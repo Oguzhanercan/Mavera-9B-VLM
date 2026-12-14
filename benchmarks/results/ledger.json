@@ -1,0 +1,285 @@
+{
+  "schema": "one row per suite/scope; result and baseline_result are percentages; null or 'pending' means not measured (never zero)",
+  "generated_from": "raw predictions independently re-scored during the release audit",
+  "common_protocol": "Greedy decoding, 12 new tokens, batch 8, NF4 backbone; same question text and suffix for both models; each model uses its own chat template (Mavera adds its fixed Turkish system prompt).",
+  "rows": [
+    {
+      "checkpoint": "Mavera-9B-VLM release weights (projector 494b1d7c…, adapter a51a2d95…)",
+      "baseline": "Qwen/Qwen3.5-9B @ c202236235762e1c871ad0ccb60c8ee5ba337b9a, NF4 language model (vision tower bf16), 256x256 resized input, thinking disabled, greedy, 12 new tokens, batch 8",
+      "suite": "CV-Bench",
+      "dataset_revision": "nyu-visionx/CV-Bench @ bc284db50d036958861cb60cdd7b77612052ce0d",
+      "evaluation_scope": "full official test roster",
+      "sample_count": 2638,
+      "metric": "official source-weighted accuracy, ((ADE20K+COCO)/2+Omni3D)/2, leading option letter",
+      "result": 48.86,
+      "baseline_result": 65.84,
+      "status": "complete; baseline protocol-compromised",
+      "protocol_notes": "Qwen exceeded the 12-token cap without a valid option on 636 rows (Mavera: 0 capped; 57 invalid free-text 'left'/'right' answers with EOS, which stay invalid under the same rule). Use the cap-corrected baseline row for comparison.",
+      "source_artifact": "benchmarks/results/predictions/cvbench-*.jsonl",
+      "result_by_source": {
+        "ADE20K": [
+          260,
+          633
+        ],
+        "COCO": [
+          435,
+          805
+        ],
+        "Omni3D": [
+          602,
+          1200
+        ]
+      },
+      "baseline_by_source": {
+        "ADE20K": [
+          325,
+          633
+        ],
+        "COCO": [
+          530,
+          805
+        ],
+        "Omni3D": [
+          877,
+          1200
+        ]
+      }
+    },
+    {
+      "checkpoint": "Mavera-9B-VLM release weights (projector 494b1d7c…, adapter a51a2d95…)",
+      "baseline": "Qwen/Qwen3.5-9B @ c202236235762e1c871ad0ccb60c8ee5ba337b9a, NF4 language model (vision tower bf16), 256x256 resized input, thinking disabled, greedy, 12 new tokens, batch 8",
+      "suite": "CV-Bench (cap-corrected baseline)",
+      "dataset_revision": "nyu-visionx/CV-Bench @ bc284db5",
+      "evaluation_scope": "full official test roster; only the 636 cap-invalid Qwen rows replayed with 192 tokens",
+      "sample_count": 2638,
+      "metric": "official source-weighted accuracy; leading letter, or explicit final option letter after EOS for replayed rows",
+      "result": 48.86,
+      "baseline_result": 78.67,
+      "status": "complete (correction partial: 490/636 recovered; 146 rows remain invalid, so the baseline is a lower bound)",
+      "protocol_notes": "Frozen policy: identical inputs/prompt/weights/greedy/batch 8; 35 replays whose first 12 decoded tokens differed from the archived output keep the original invalid result; 113 replays still lacked EOS at 192 tokens. No Mavera row met the trigger. Free text was never mapped to an option for either model.",
+      "source_artifact": "benchmarks/results/predictions/cvbench-qwen3.5-9b-matched-cap-retry-192.jsonl"
+    },
+    {
+      "checkpoint": "Mavera-9B-VLM release weights (projector 494b1d7c…, adapter a51a2d95…)",
+      "baseline": "Qwen/Qwen3.5-9B @ c202236235762e1c871ad0ccb60c8ee5ba337b9a, NF4 language model (vision tower bf16), 256x256 resized input, thinking disabled, greedy, 12 new tokens, batch 8",
+      "suite": "CV-Bench (exposure-screened)",
+      "dataset_revision": "nyu-visionx/CV-Bench @ bc284db5",
+      "evaluation_scope": "official roster minus 9 rows with possible perceptual matches to earlier training images",
+      "sample_count": 2629,
+      "metric": "official source-weighted accuracy",
+      "result": 48.84,
+      "baseline_result": 78.73,
+      "status": "complete",
+      "protocol_notes": "Baseline shown after the same cap correction (uncorrected 65.85).",
+      "source_artifact": "benchmarks/manifests/screened-ids.json"
+    },
+    {
+      "checkpoint": "Mavera-9B-VLM release weights (projector 494b1d7c…, adapter a51a2d95…)",
+      "baseline": "Qwen/Qwen3.5-9B @ c202236235762e1c871ad0ccb60c8ee5ba337b9a, NF4 language model (vision tower bf16), 256x256 resized input, thinking disabled, greedy, 12 new tokens, batch 8",
+      "suite": "POPE",
+      "dataset_revision": "AoiDragon/POPE @ 08d957b917e5a378a2f99d35b6293c536a66298b (COCO val2014 images)",
+      "evaluation_scope": "full official COCO roster (random/popular/adversarial)",
+      "sample_count": 9000,
+      "metric": "accuracy (official POPE yes/no rule)",
+      "result": 79.57,
+      "baseline_result": 86.62,
+      "status": "complete",
+      "protocol_notes": "Includes 504 rows on 28 images that appear as caption-training images in the Mavera training lineage; prefer the screened row.",
+      "source_artifact": "benchmarks/results/predictions/pope-*.jsonl",
+      "extra_metrics": {
+        "mavera": {
+          "precision": 92.41,
+          "recall": 64.42,
+          "f1": 75.92,
+          "yes_ratio": 34.86
+        },
+        "baseline": {
+          "precision": 94.06,
+          "recall": 78.18,
+          "f1": 85.39,
+          "yes_ratio": 41.56
+        }
+      }
+    },
+    {
+      "checkpoint": "Mavera-9B-VLM release weights (projector 494b1d7c…, adapter a51a2d95…)",
+      "baseline": "Qwen/Qwen3.5-9B @ c202236235762e1c871ad0ccb60c8ee5ba337b9a, NF4 language model (vision tower bf16), 256x256 resized input, thinking disabled, greedy, 12 new tokens, batch 8",
+      "suite": "POPE",
+      "dataset_revision": "AoiDragon/POPE @ 08d957b917e5a378a2f99d35b6293c536a66298b (COCO val2014 images)",
+      "evaluation_scope": "historical-exposure screened",
+      "sample_count": 8388,
+      "metric": "accuracy (official POPE yes/no rule)",
+      "result": 79.26,
+      "baseline_result": 86.5,
+      "status": "complete",
+      "protocol_notes": "Removes every POPE image matched to any historical project training manifest.",
+      "source_artifact": "benchmarks/results/predictions/pope-*.jsonl",
+      "extra_metrics": {
+        "mavera": {
+          "precision": 92.43,
+          "recall": 63.73,
+          "f1": 75.44,
+          "yes_ratio": 34.48
+        },
+        "baseline": {
+          "precision": 94.27,
+          "recall": 77.73,
+          "f1": 85.21,
+          "yes_ratio": 41.23
+        }
+      }
+    },
+    {
+      "checkpoint": "Mavera-9B-VLM release weights (projector 494b1d7c…, adapter a51a2d95…)",
+      "baseline": "Qwen/Qwen3.5-9B @ c202236235762e1c871ad0ccb60c8ee5ba337b9a, NF4 language model (vision tower bf16), 256x256 resized input, thinking disabled, greedy, 12 new tokens, batch 8",
+      "suite": "VQAv2-TR",
+      "dataset_revision": "VQA v2 val2014 annotations, Turkish template translation (this project)",
+      "evaluation_scope": "custom Turkish template translation of VQAv2 val2014 questions (6 categories)",
+      "sample_count": 2400,
+      "metric": "strict normalized exact match",
+      "result": 62.38,
+      "baseline_result": 80.71,
+      "status": "complete",
+      "protocol_notes": "Custom subset, not the official VQAv2 benchmark. Includes 148 rows on 139 images present as training images in the Mavera lineage; prefer the screened row.",
+      "extra_metrics": {
+        "ten_reference_consensus": {
+          "mavera": 66.52,
+          "baseline": 85.76
+        }
+      },
+      "source_artifact": "benchmarks/results/predictions/vqav2-tr-*.jsonl"
+    },
+    {
+      "checkpoint": "Mavera-9B-VLM release weights (projector 494b1d7c…, adapter a51a2d95…)",
+      "baseline": "Qwen/Qwen3.5-9B @ c202236235762e1c871ad0ccb60c8ee5ba337b9a, NF4 language model (vision tower bf16), 256x256 resized input, thinking disabled, greedy, 12 new tokens, batch 8",
+      "suite": "VQAv2-TR",
+      "dataset_revision": "VQA v2 val2014 annotations, Turkish template translation (this project)",
+      "evaluation_scope": "historical-exposure screened",
+      "sample_count": 2196,
+      "metric": "strict normalized exact match",
+      "result": 62.16,
+      "baseline_result": 80.92,
+      "status": "complete",
+      "protocol_notes": "",
+      "extra_metrics": {
+        "ten_reference_consensus": {
+          "mavera": 66.53,
+          "baseline": 85.94
+        }
+      },
+      "source_artifact": "benchmarks/results/predictions/vqav2-tr-*.jsonl"
+    },
+    {
+      "checkpoint": "Mavera-9B-VLM release weights (projector 494b1d7c…, adapter a51a2d95…)",
+      "baseline": "Qwen/Qwen3.5-9B @ c202236235762e1c871ad0ccb60c8ee5ba337b9a, NF4 language model (vision tower bf16), 256x256 resized input, thinking disabled, greedy, 12 new tokens, batch 8",
+      "suite": "GQA",
+      "dataset_revision": "GQA 1.2 balanced validation questions (English)",
+      "evaluation_scope": "stratified subset (seed 481533) of a 2,648-question prepared pool",
+      "sample_count": 1500,
+      "metric": "strict normalized exact match (no synonym list)",
+      "result": 36.53,
+      "baseline_result": 65.0,
+      "status": "complete (subset)",
+      "protocol_notes": "Not the full GQA test-dev; answers require hydration from the official question file (see benchmarks/score.py --gqa-questions). 8 Mavera and 2 Qwen outputs hit the 12-token cap.",
+      "source_artifact": "benchmarks/results/predictions/gqa-*.jsonl"
+    },
+    {
+      "checkpoint": "Mavera-9B-VLM release weights (projector 494b1d7c…, adapter a51a2d95…)",
+      "baseline": "Qwen/Qwen3.5-9B @ c202236235762e1c871ad0ccb60c8ee5ba337b9a, NF4 language model (vision tower bf16), 256x256 resized input, thinking disabled, greedy, 12 new tokens, batch 8",
+      "suite": "Natural spatial pairs",
+      "dataset_revision": "COCO val2017 + reserved COCO train2017 instance annotations (this project)",
+      "evaluation_scope": "388 distinct-image pairs with opposite left/right or above/below answers",
+      "sample_count": 388,
+      "metric": "both answers in a pair correct",
+      "result": 52.32,
+      "baseline_result": 57.22,
+      "status": "complete",
+      "protocol_notes": "Turkish prompts with inline options. Per-question accuracy: Mavera 59.02, Qwen 77.96.",
+      "source_artifact": "benchmarks/results/predictions/natural-spatial-*.jsonl"
+    },
+    {
+      "checkpoint": "Mavera-9B-VLM release weights (projector 494b1d7c…, adapter a51a2d95…)",
+      "baseline": "Qwen/Qwen3.5-9B @ c202236235762e1c871ad0ccb60c8ee5ba337b9a, NF4 language model (vision tower bf16), 256x256 resized input, thinking disabled, greedy, 12 new tokens, batch 8",
+      "suite": "COCO dominant-instance recognition",
+      "dataset_revision": "COCO val2017 instances (this project)",
+      "evaluation_scope": "stratified subset (seed 481534) of 1,250 images",
+      "sample_count": 1000,
+      "metric": "strict normalized exact match against one Turkish category label",
+      "result": 65.2,
+      "baseline_result": 49.3,
+      "status": "complete (subset)",
+      "protocol_notes": "Not a fair recognition comparison: Mavera was trained on the same COCO-category Turkish label vocabulary and answer format; the manifest has no synonyms, so Qwen synonyms and hypernyms (e.g. 'trafik ışığı', 'park metre', 'yiyecek') score as errors.",
+      "source_artifact": "benchmarks/results/predictions/recognition-*.jsonl"
+    },
+    {
+      "checkpoint": "Mavera-9B-VLM release weights (projector 494b1d7c…, adapter a51a2d95…)",
+      "baseline": "Bilge-9B-base (no adapter), same prompt",
+      "suite": "TurkishMMLU-sub (text only)",
+      "dataset_revision": "TurkishMMLU (9 subjects, stratified seed 481535)",
+      "evaluation_scope": "450-question subset",
+      "sample_count": 450,
+      "metric": "leading option letter of a 12-token generation",
+      "result": 36.22,
+      "baseline_result": null,
+      "status": "complete; baseline not comparable",
+      "protocol_notes": "The base model is not instruction tuned; all 450 of its generations hit the 12-token cap and 309 had no leading letter (4.0% scored). This measures format compliance, not knowledge, so no baseline value is reported.",
+      "source_artifact": "benchmarks/results/predictions/turkishmmlu-sub-mavera-9b-vlm.jsonl"
+    },
+    {
+      "checkpoint": "Mavera-9B-VLM release weights (projector 494b1d7c…, adapter a51a2d95…)",
+      "baseline": "Qwen/Qwen3.5-9B @ c202236235762e1c871ad0ccb60c8ee5ba337b9a, NF4 language model (vision tower bf16), 256x256 resized input, thinking disabled, greedy, 12 new tokens, batch 8",
+      "suite": "Sealed caption audit",
+      "dataset_revision": "Crossmodal-3600, 40 images sealed until after checkpoint selection",
+      "evaluation_scope": "40 images, one Turkish single-sentence caption each, 64 new tokens",
+      "sample_count": 40,
+      "metric": "useful-and-reliable captions (model-assisted, source-blind photo inspection)",
+      "result": 25.0,
+      "baseline_result": 77.5,
+      "status": "complete",
+      "protocol_notes": "Counts: Mavera 10/40 useful, 25/40 with material errors; Qwen 31/40 useful, 8/40 material errors; an earlier internal checkpoint 8/40 and 25/40. Paired change vs that checkpoint not significant (exact McNemar p=0.727). One model-assisted reviewer per caption; no independent human verification or agreement estimate.",
+      "source_artifact": "internal audit record (not redistributed)"
+    },
+    {
+      "suite": "XM3600 full (3,600 images) caption generation",
+      "dataset_revision": null,
+      "evaluation_scope": null,
+      "sample_count": null,
+      "metric": null,
+      "checkpoint": "Mavera-9B-VLM release weights (projector 494b1d7c…, adapter a51a2d95…)",
+      "baseline": null,
+      "result": "pending",
+      "baseline_result": null,
+      "status": "not run",
+      "protocol_notes": "Not evaluated for this release.",
+      "source_artifact": null
+    },
+    {
+      "suite": "MME / MMBench / official GQA test-dev / official VQAv2 test-dev",
+      "dataset_revision": null,
+      "evaluation_scope": null,
+      "sample_count": null,
+      "metric": null,
+      "checkpoint": "Mavera-9B-VLM release weights (projector 494b1d7c…, adapter a51a2d95…)",
+      "baseline": null,
+      "result": "pending",
+      "baseline_result": null,
+      "status": "not run",
+      "protocol_notes": "Not evaluated for this release.",
+      "source_artifact": null
+    },
+    {
+      "suite": "Qwen3.5-9B native-resolution comparison on the full suites",
+      "dataset_revision": null,
+      "evaluation_scope": null,
+      "sample_count": null,
+      "metric": null,
+      "checkpoint": "Mavera-9B-VLM release weights (projector 494b1d7c…, adapter a51a2d95…)",
+      "baseline": null,
+      "result": "pending",
+      "baseline_result": null,
+      "status": "not run",
+      "protocol_notes": "Not evaluated for this release.",
+      "source_artifact": null
+    }
+  ]
+}

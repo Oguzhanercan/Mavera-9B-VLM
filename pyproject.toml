@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mavera-vlm"
+version = "0.1.0"
+description = "Mavera 9B VLM: Turkish-first vision-language research preview. Built with Bilge."
+requires-python = ">=3.10"
+readme = "README.md"
+license = {file = "LICENSE"}
+dependencies = [
+    "torch==2.9.1",
+    "torchvision==0.24.1",
+    "transformers==5.20.2",
+    "peft==0.21.2",
+    "bitsandbytes==0.50.2",
+    "accelerate==1.13.0",
+    "pillow==12.1.1",
+    "safetensors==0.8.0",
+    "huggingface-hub==2.4.0",
+]
+
+[project.optional-dependencies]
+demo = ["gradio==6.33.0"]
+test = ["pytest==9.0.2"]
+
+[project.scripts]
+mavera-vlm = "mavera_vlm.inference:main"
+mavera-vlm-demo = "mavera_vlm.demo:main"
+
+[tool.setuptools.packages.find]
+include = ["mavera_vlm"]

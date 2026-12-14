@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use Mavera 9B VLM, please cite this release."
+title: "Mavera 9B VLM: a Turkish-first vision-language research preview built with Bilge"
+type: software
+version: "0.1.0"
+date-released: "2026-12-14"
+license: Apache-2.0
+repository-code: "https://github.com/Oguzhanercan/Mavera-9B-VLM"
+authors:
+  - name: "The Mavera 9B VLM authors"
+keywords:
+  - Turkish
+  - vision-language model
+  - Bilge
+references:
+  - type: software
+    title: "Bilge-9B-base"
+    authors:
+      - name: "TÜBİTAK BİLGEM"
+    url: "https://huggingface.co/BILGEM-AI/Bilge-9B-base"

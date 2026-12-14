@@ -1,0 +1,22 @@
+Mavera 9B VLM
+Copyright 2026 The Mavera 9B VLM authors
+
+Built with Bilge - https://bilge.gov.tr/license
+This model is derived from Bilge-9B-base, developed by TÜBİTAK BİLGEM, and is made available under the
+TÜBİTAK Bilge Community License Agreement (bilge-community-1.0). "Tübitak Bilge" is used as a trademark by
+TÜBİTAK BİLGEM. This project is not affiliated with or endorsed by TÜBİTAK or TÜBİTAK BİLGEM.
+
+The source code in this repository is licensed under the Apache License, Version 2.0.
+
+Third-party components and data
+- SigLIP 2 (google/siglip2-base-patch16-256), Google, Apache-2.0. Downloaded at runtime; not redistributed.
+- POPE annotations (AoiDragon/POPE @ 08d957b917e5a378a2f99d35b6293c536a66298b), MIT License.
+  benchmarks/manifests/pope.jsonl adapts these records. See licenses/POPE-MIT.txt.
+- CV-Bench (nyu-visionx/CV-Bench @ bc284db50d036958861cb60cdd7b77612052ce0d), Cambrian-1 authors, Apache-2.0.
+  benchmarks/manifests/cvbench.jsonl adapts these records without image bytes.
+- VQA v2 annotations, VQA Consortium, CC BY 4.0. benchmarks/manifests/vqav2-tr.jsonl subsets and translates
+  questions and reference answers into Turkish.
+- COCO annotations, COCO Consortium, CC BY 4.0. The recognition and natural-spatial manifests are derived from
+  COCO instance annotations. COCO images are not redistributed.
+- GQA (Hudson and Manning), CC BY 4.0. The GQA manifest lists question and image identifiers only.
+- TurkishMMLU. The manifest lists question identifiers only.

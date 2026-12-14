@@ -1,0 +1,450 @@
+{"id":"turkishmmlu-sub:3","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:4","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:7","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:9","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:11","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:12","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:13","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:14","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:19","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:22","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:25","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:28","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:29","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:36","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:37","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:39","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:41","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:42","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:44","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:45","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:47","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:48","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:49","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:50","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:52","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:53","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:55","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:56","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:60","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:61","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:62","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:63","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:65","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:68","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:69","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:71","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:74","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:75","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:76","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:80","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:82","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:84","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:85","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:89","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:90","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:91","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:92","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:94","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:96","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:100","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:104","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:105","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:106","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:107","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:108","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:110","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:114","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:115","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:116","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:118","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:120","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:121","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:122","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:125","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:126","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:128","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:130","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:134","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:135","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:136","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:137","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:139","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:140","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:141","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:142","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:145","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:147","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:148","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:151","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:152","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:153","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:156","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:158","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:159","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:161","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:163","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:165","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:167","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:169","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:171","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:175","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:176","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:179","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:180","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:181","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:183","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:184","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:188","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:189","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:191","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:194","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:195","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:196","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:197","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:198","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:200","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:201","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:202","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:203","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:204","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:211","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:214","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:217","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:218","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:219","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:220","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:222","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:228","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:229","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:230","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:231","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:232","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:235","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:237","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:239","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:240","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:244","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:245","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:248","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:249","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:250","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:251","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:254","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:255","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:256","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:259","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:260","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:264","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:266","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:267","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:268","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:274","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:276","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:281","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:283","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:285","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:287","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:289","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:291","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:293","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:294","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:295","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:297","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:301","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:304","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:305","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:306","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:308","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:309","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:310","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:312","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:313","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:314","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:317","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:324","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:325","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:327","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:328","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:329","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:330","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:334","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:335","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:338","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:339","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:342","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:343","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:344","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:345","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:346","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:348","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:350","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:354","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:359","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:361","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:362","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:363","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:364","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:366","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:370","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:371","category":"Philosophy","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:373","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:375","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:378","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:380","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:381","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:383","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:384","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:385","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:386","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:387","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:388","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:389","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:390","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:391","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:393","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:395","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:398","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:400","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:401","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:402","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:403","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:408","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:409","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:411","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:413","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:417","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:418","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:419","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:420","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:421","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:423","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:424","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:425","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:427","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:429","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:431","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:436","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:439","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:443","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:444","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:446","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:448","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:449","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:450","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:451","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:452","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:453","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:456","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:457","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:459","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:462","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:464","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:470","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:472","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:473","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:479","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:481","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:483","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:485","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:487","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:489","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:490","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:492","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:493","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:494","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:495","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:496","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:499","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:501","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:502","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:503","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:504","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:505","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:508","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:509","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:511","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:512","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:514","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:516","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:518","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:520","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:521","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:522","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:527","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:529","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:530","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:531","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:532","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:533","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:536","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:540","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:542","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:543","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:544","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:545","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:547","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:548","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:549","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:553","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:554","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:556","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:557","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:562","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:564","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:565","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:567","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:570","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:571","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:575","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:577","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:579","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:580","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:584","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:585","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:586","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:590","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:592","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:594","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:595","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:597","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:599","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:602","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:610","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:611","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:614","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:616","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:618","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:620","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:621","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:622","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:623","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:624","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:626","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:627","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:634","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:635","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:637","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:639","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:640","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:641","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:643","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:646","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:648","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:649","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:650","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:651","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:652","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:653","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:656","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:657","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:661","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:662","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:663","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:664","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:665","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:666","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:668","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:669","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:671","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:674","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:675","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:677","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:680","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:684","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:685","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:686","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:688","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:689","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:690","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:691","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:692","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:696","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:698","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:699","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:706","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:707","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:710","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:712","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:714","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:715","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:719","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:723","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:724","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:725","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:726","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:728","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:729","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:730","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:732","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:733","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:734","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:735","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:736","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:738","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:739","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:741","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:744","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:745","category":"Geography","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:750","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:752","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:756","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:757","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:759","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:762","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:763","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:765","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:767","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:770","category":"Religion and Ethics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:772","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:774","category":"Biology","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:775","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:776","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:778","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:780","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:790","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:791","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:792","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:796","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:797","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:799","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:800","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:803","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:805","category":"Physics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:809","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:810","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:811","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:813","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:815","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:820","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:822","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:823","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:826","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:829","category":"Chemistry","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:838","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:841","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:842","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:843","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:844","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:845","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:847","category":"Mathematics","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:850","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:852","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:853","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:854","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:857","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:858","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:862","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:866","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:869","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:872","category":"History","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:877","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:881","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:882","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:886","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:887","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:890","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:891","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:892","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:894","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}
+{"id":"turkishmmlu-sub:898","category":"Turkish Language and Literature","source":"TurkishMMLU-sub"}

@@ -1,0 +1,1500 @@
+{"id":"gqa:1425617","generation":{"text":"Pasta","eos":true,"new_tokens":3}}
+{"id":"gqa:19218107","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:09760804","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:14389628","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:11611704","generation":{"text":"Television","eos":true,"new_tokens":2}}
+{"id":"gqa:07763814","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:10276917","generation":{"text":"Bus","eos":true,"new_tokens":2}}
+{"id":"gqa:08264680","generation":{"text":"Sandviç","eos":true,"new_tokens":3}}
+{"id":"gqa:04482004","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:04150896","generation":{"text":"Women","eos":true,"new_tokens":2}}
+{"id":"gqa:14202522","generation":{"text":"Horse","eos":true,"new_tokens":3}}
+{"id":"gqa:19252377","generation":{"text":"Someone in a red shirt","eos":true,"new_tokens":6}}
+{"id":"gqa:10676770","generation":{"text":"Red","eos":true,"new_tokens":2}}
+{"id":"gqa:011000914","generation":{"text":"A person","eos":true,"new_tokens":3}}
+{"id":"gqa:16144667","generation":{"text":"muz","eos":true,"new_tokens":2}}
+{"id":"gqa:13461969","generation":{"text":"Cat","eos":true,"new_tokens":2}}
+{"id":"gqa:02785248","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:10226152","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:14212199","generation":{"text":"Keyboard","eos":true,"new_tokens":2}}
+{"id":"gqa:03804588","generation":{"text":"Medium","eos":true,"new_tokens":2}}
+{"id":"gqa:15138757","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:02155706","generation":{"text":"Purple","eos":true,"new_tokens":3}}
+{"id":"gqa:08625058","generation":{"text":"Mustard seeds","eos":true,"new_tokens":4}}
+{"id":"gqa:10889107","generation":{"text":"Right","eos":true,"new_tokens":2}}
+{"id":"gqa:10202317","generation":{"text":"Bench","eos":true,"new_tokens":2}}
+{"id":"gqa:16410097","generation":{"text":"Green","eos":true,"new_tokens":2}}
+{"id":"gqa:16706338","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:0735231","generation":{"text":"Black","eos":true,"new_tokens":2}}
+{"id":"gqa:06355118","generation":{"text":"Park","eos":true,"new_tokens":2}}
+{"id":"gqa:12794466","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:06504515","generation":{"text":"Container","eos":true,"new_tokens":2}}
+{"id":"gqa:04229467","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:18368019","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:03423069","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:17877389","generation":{"text":"no","eos":true,"new_tokens":2}}
+{"id":"gqa:04438118","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:00139914","generation":{"text":"A man","eos":true,"new_tokens":3}}
+{"id":"gqa:07394380","generation":{"text":"bookshelf","eos":true,"new_tokens":3}}
+{"id":"gqa:01314787","generation":{"text":"pineapple","eos":true,"new_tokens":3}}
+{"id":"gqa:09905003","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:10655613","generation":{"text":"A house","eos":true,"new_tokens":3}}
+{"id":"gqa:00301082","generation":{"text":"Pasta","eos":true,"new_tokens":3}}
+{"id":"gqa:16791527","generation":{"text":"indoors","eos":true,"new_tokens":3}}
+{"id":"gqa:09686869","generation":{"text":"Large","eos":true,"new_tokens":2}}
+{"id":"gqa:14600257","generation":{"text":"White potatoes","eos":true,"new_tokens":3}}
+{"id":"gqa:02520","generation":{"text":"Halı","eos":true,"new_tokens":3}}
+{"id":"gqa:14930721","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:16926567","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:02455798","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:17394881","generation":{"text":"Dry","eos":true,"new_tokens":2}}
+{"id":"gqa:19524222","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:00297926","generation":{"text":"Twine","eos":true,"new_tokens":3}}
+{"id":"gqa:1222061","generation":{"text":"Covered metal","eos":true,"new_tokens":4}}
+{"id":"gqa:00507391","generation":{"text":"Tennis courts","eos":true,"new_tokens":4}}
+{"id":"gqa:17676557","generation":{"text":"The woman","eos":true,"new_tokens":3}}
+{"id":"gqa:1165000","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:06861728","generation":{"text":"Right","eos":true,"new_tokens":2}}
+{"id":"gqa:05193159","generation":{"text":"Pizza","eos":true,"new_tokens":3}}
+{"id":"gqa:10695294","generation":{"text":"blue","eos":true,"new_tokens":2}}
+{"id":"gqa:18722548","generation":{"text":"Wearing a tie","eos":true,"new_tokens":5}}
+{"id":"gqa:06572404","generation":{"text":"Metal","eos":true,"new_tokens":2}}
+{"id":"gqa:10767994","generation":{"text":"A man in a suit","eos":true,"new_tokens":6}}
+{"id":"gqa:05937014","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:04251986","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:031066682","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:07736782","generation":{"text":"bottom","eos":true,"new_tokens":2}}
+{"id":"gqa:11799536","generation":{"text":"sheep","eos":true,"new_tokens":3}}
+{"id":"gqa:13168163","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:1219414","generation":{"text":"Port","eos":true,"new_tokens":2}}
+{"id":"gqa:04819554","generation":{"text":"sandalye","eos":true,"new_tokens":4}}
+{"id":"gqa:12985398","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:1262896","generation":{"text":"Dark-colored","eos":true,"new_tokens":3}}
+{"id":"gqa:14171019","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:00939241","generation":{"text":"koyun","eos":true,"new_tokens":3}}
+{"id":"gqa:16110130","generation":{"text":"Bookshelf","eos":true,"new_tokens":3}}
+{"id":"gqa:1661241","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:17511893","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:11215679","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:19987722","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:096055","generation":{"text":"One of the women","eos":true,"new_tokens":5}}
+{"id":"gqa:091016061","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:03884735","generation":{"text":"Black metal","eos":true,"new_tokens":3}}
+{"id":"gqa:07831798","generation":{"text":"Skis","eos":true,"new_tokens":3}}
+{"id":"gqa:0226329","generation":{"text":"Sandalye","eos":true,"new_tokens":4}}
+{"id":"gqa:09847240","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:05832581","generation":{"text":"Black","eos":true,"new_tokens":2}}
+{"id":"gqa:1599813","generation":{"text":"Kitchen","eos":true,"new_tokens":3}}
+{"id":"gqa:141002299","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:10636548","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:17778787","generation":{"text":"Remote control and a few items","eos":true,"new_tokens":7}}
+{"id":"gqa:03768063","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:05925408","generation":{"text":"Bicycle","eos":true,"new_tokens":3}}
+{"id":"gqa:19738574","generation":{"text":"White","eos":true,"new_tokens":2}}
+{"id":"gqa:07862138","generation":{"text":"zebra","eos":true,"new_tokens":3}}
+{"id":"gqa:04165646","generation":{"text":"White dispensers","eos":true,"new_tokens":4}}
+{"id":"gqa:06385565","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:01243024","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:18233263","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:09677868","generation":{"text":"He's holding a cell phone.","eos":true,"new_tokens":8}}
+{"id":"gqa:0450744","generation":{"text":"in front of the bench","eos":true,"new_tokens":6}}
+{"id":"gqa:17710957","generation":{"text":"Flax seeds","eos":true,"new_tokens":4}}
+{"id":"gqa:14546002","generation":{"text":"Horse","eos":true,"new_tokens":3}}
+{"id":"gqa:11686101","generation":{"text":"Green","eos":true,"new_tokens":2}}
+{"id":"gqa:08700891","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:16882183","generation":{"text":"Laptop","eos":true,"new_tokens":3}}
+{"id":"gqa:12401615","generation":{"text":"Someone in a lab coat","eos":true,"new_tokens":6}}
+{"id":"gqa:0739985","generation":{"text":"Park","eos":true,"new_tokens":2}}
+{"id":"gqa:10714551","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:19901962","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:1928972","generation":{"text":"Groceries","eos":true,"new_tokens":4}}
+{"id":"gqa:17444505","generation":{"text":"Black","eos":true,"new_tokens":2}}
+{"id":"gqa:10683073","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:11185937","generation":{"text":"Silver","eos":true,"new_tokens":2}}
+{"id":"gqa:0056332","generation":{"text":"food","eos":true,"new_tokens":2}}
+{"id":"gqa:07564785","generation":{"text":"Green pepper","eos":true,"new_tokens":3}}
+{"id":"gqa:07259367","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:061010693","generation":{"text":"Sandalye","eos":true,"new_tokens":4}}
+{"id":"gqa:01956649","generation":{"text":"Fire hydrant","eos":true,"new_tokens":4}}
+{"id":"gqa:12755269","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:06867767","generation":{"text":"Broccoli","eos":true,"new_tokens":3}}
+{"id":"gqa:02161101","generation":{"text":"sheep and cattle","eos":true,"new_tokens":5}}
+{"id":"gqa:05495411","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:07973308","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:04335739","generation":{"text":"dog","eos":true,"new_tokens":2}}
+{"id":"gqa:08858311","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:00485778","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:03697893","generation":{"text":"Bombs","eos":true,"new_tokens":3}}
+{"id":"gqa:01582703","generation":{"text":"Chest of drawers","eos":true,"new_tokens":6}}
+{"id":"gqa:17239662","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:05675828","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:1090899","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:01729410","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:07646215","generation":{"text":"A train","eos":true,"new_tokens":3}}
+{"id":"gqa:03799338","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:10212761","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:05656452","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:10473154","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:15192392","generation":{"text":"Asphalt","eos":true,"new_tokens":3}}
+{"id":"gqa:10741506","generation":{"text":"Broccoli","eos":true,"new_tokens":3}}
+{"id":"gqa:08357975","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:15735985","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:041050800","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:18130638","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:1132064","generation":{"text":"Right","eos":true,"new_tokens":2}}
+{"id":"gqa:05755388","generation":{"text":"blue","eos":true,"new_tokens":2}}
+{"id":"gqa:17934025","generation":{"text":"Black","eos":true,"new_tokens":2}}
+{"id":"gqa:06251913","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:12495752","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:05272688","generation":{"text":"dizüstü bilgisayar","eos":true,"new_tokens":4}}
+{"id":"gqa:06183032","generation":{"text":"Turquoise","eos":true,"new_tokens":3}}
+{"id":"gqa:18135013","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:01178979","generation":{"text":"Spatula","eos":true,"new_tokens":4}}
+{"id":"gqa:09608761","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:13297741","generation":{"text":"Laptop","eos":true,"new_tokens":3}}
+{"id":"gqa:02686665","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:13663542","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:14789127","generation":{"text":"Pasta","eos":true,"new_tokens":3}}
+{"id":"gqa:08495359","generation":{"text":"Right","eos":true,"new_tokens":2}}
+{"id":"gqa:12603153","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:15556441","generation":{"text":"surfboards","eos":true,"new_tokens":4}}
+{"id":"gqa:05656360","generation":{"text":"Ahşap masa","eos":true,"new_tokens":3}}
+{"id":"gqa:04153007","generation":{"text":"A person","eos":true,"new_tokens":3}}
+{"id":"gqa:061024904","generation":{"text":"Baguette","eos":true,"new_tokens":4}}
+{"id":"gqa:101024684","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:102686","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:08971307","generation":{"text":"Right","eos":true,"new_tokens":2}}
+{"id":"gqa:04499449","generation":{"text":"Smartphone","eos":true,"new_tokens":3}}
+{"id":"gqa:04198162","generation":{"text":"Checkered","eos":true,"new_tokens":3}}
+{"id":"gqa:02138076","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:13482473","generation":{"text":"Bike","eos":true,"new_tokens":3}}
+{"id":"gqa:03113126","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:11198855","generation":{"text":"bottom","eos":true,"new_tokens":2}}
+{"id":"gqa:06103331","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:18158458","generation":{"text":"A black jacket","eos":true,"new_tokens":4}}
+{"id":"gqa:00372905","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:00296203","generation":{"text":"Cell phone","eos":true,"new_tokens":3}}
+{"id":"gqa:19121694","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:06580658","generation":{"text":"Pedestrian crossing sign","eos":true,"new_tokens":5}}
+{"id":"gqa:0879828","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:15667934","generation":{"text":"green","eos":true,"new_tokens":2}}
+{"id":"gqa:02571190","generation":{"text":"Streetlight","eos":true,"new_tokens":3}}
+{"id":"gqa:01162983","generation":{"text":"Right","eos":true,"new_tokens":2}}
+{"id":"gqa:0919878","generation":{"text":"Top","eos":true,"new_tokens":2}}
+{"id":"gqa:10324301","generation":{"text":"A young man in a red jacket and black helmet skiing.","eos":false,"new_tokens":12}}
+{"id":"gqa:12903058","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:061014410","generation":{"text":"Pitcher","eos":true,"new_tokens":3}}
+{"id":"gqa:01334168","generation":{"text":"A few items","eos":true,"new_tokens":4}}
+{"id":"gqa:16353745","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:13302981","generation":{"text":"Sandalye","eos":true,"new_tokens":4}}
+{"id":"gqa:021031521","generation":{"text":"Bus stop","eos":true,"new_tokens":3}}
+{"id":"gqa:04707102","generation":{"text":"Boat","eos":true,"new_tokens":3}}
+{"id":"gqa:09759889","generation":{"text":"Summer clothing","eos":true,"new_tokens":3}}
+{"id":"gqa:07736728","generation":{"text":"Clock tower","eos":true,"new_tokens":3}}
+{"id":"gqa:14489901","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:101004571","generation":{"text":"Pepper","eos":true,"new_tokens":3}}
+{"id":"gqa:00544942","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:11400960","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:136363","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:15381677","generation":{"text":"Gray","eos":true,"new_tokens":2}}
+{"id":"gqa:051025415","generation":{"text":"Batter and catcher","eos":true,"new_tokens":5}}
+{"id":"gqa:08851877","generation":{"text":"Red","eos":true,"new_tokens":2}}
+{"id":"gqa:181065628","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:05481721","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:11121255","generation":{"text":"A spoon","eos":true,"new_tokens":3}}
+{"id":"gqa:16976395","generation":{"text":"Apple","eos":true,"new_tokens":2}}
+{"id":"gqa:1732795","generation":{"text":"A bus","eos":true,"new_tokens":3}}
+{"id":"gqa:08561284","generation":{"text":"Bear","eos":true,"new_tokens":2}}
+{"id":"gqa:12834052","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:03810999","generation":{"text":"Butterfly","eos":true,"new_tokens":3}}
+{"id":"gqa:026778","generation":{"text":"PDA","eos":true,"new_tokens":3}}
+{"id":"gqa:10541735","generation":{"text":"A player","eos":true,"new_tokens":3}}
+{"id":"gqa:03565985","generation":{"text":"sandalye","eos":true,"new_tokens":4}}
+{"id":"gqa:1583868","generation":{"text":"Bicycles","eos":true,"new_tokens":4}}
+{"id":"gqa:06943471","generation":{"text":"Tava","eos":true,"new_tokens":3}}
+{"id":"gqa:05738524","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:0623393","generation":{"text":"Cotton","eos":true,"new_tokens":3}}
+{"id":"gqa:01466731","generation":{"text":"A view of a tennis match on a grass court.","eos":true,"new_tokens":12}}
+{"id":"gqa:18922890","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:09235971","generation":{"text":"black","eos":true,"new_tokens":2}}
+{"id":"gqa:03713699","generation":{"text":"Boards and a train","eos":true,"new_tokens":6}}
+{"id":"gqa:07600467","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:19260748","generation":{"text":"cat","eos":true,"new_tokens":2}}
+{"id":"gqa:14755137","generation":{"text":"Officers","eos":true,"new_tokens":4}}
+{"id":"gqa:04736174","generation":{"text":"A bench","eos":true,"new_tokens":3}}
+{"id":"gqa:08541957","generation":{"text":"Bag","eos":true,"new_tokens":2}}
+{"id":"gqa:0448428","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:13710621","generation":{"text":"Right","eos":true,"new_tokens":2}}
+{"id":"gqa:02436900","generation":{"text":"indoors","eos":true,"new_tokens":3}}
+{"id":"gqa:1233873","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:18447444","generation":{"text":"shape","eos":true,"new_tokens":2}}
+{"id":"gqa:19452646","generation":{"text":"Skateboard","eos":true,"new_tokens":4}}
+{"id":"gqa:051065138","generation":{"text":"Blue","eos":true,"new_tokens":2}}
+{"id":"gqa:1860493","generation":{"text":"Microwave oven","eos":true,"new_tokens":4}}
+{"id":"gqa:16314615","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:09149080","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:00869169","generation":{"text":"Television","eos":true,"new_tokens":2}}
+{"id":"gqa:00515034","generation":{"text":"Metal table","eos":true,"new_tokens":3}}
+{"id":"gqa:12585475","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:17233758","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:07337711","generation":{"text":"Black top and blue skirt","eos":true,"new_tokens":6}}
+{"id":"gqa:15569041","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:13810935","generation":{"text":"Buttons","eos":true,"new_tokens":2}}
+{"id":"gqa:13302983","generation":{"text":"Stick","eos":true,"new_tokens":3}}
+{"id":"gqa:18655857","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:08461509","generation":{"text":"Traffic lights and signs","eos":true,"new_tokens":5}}
+{"id":"gqa:18190","generation":{"text":"A black and red jacket","eos":true,"new_tokens":6}}
+{"id":"gqa:02829270","generation":{"text":"Beach","eos":true,"new_tokens":3}}
+{"id":"gqa:11402917","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:0238288","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:00139706","generation":{"text":"Metal","eos":true,"new_tokens":2}}
+{"id":"gqa:01843179","generation":{"text":"train","eos":true,"new_tokens":2}}
+{"id":"gqa:07523524","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:1219501","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:031067171","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:11800481","generation":{"text":"Fences or letters","eos":true,"new_tokens":5}}
+{"id":"gqa:13896212","generation":{"text":"Pizza slices","eos":true,"new_tokens":4}}
+{"id":"gqa:05865491","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:02542991","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:02571224","generation":{"text":"Traffic sign","eos":true,"new_tokens":3}}
+{"id":"gqa:17950191","generation":{"text":"Celery","eos":true,"new_tokens":3}}
+{"id":"gqa:12401547","generation":{"text":"Beyaz giysi","eos":true,"new_tokens":3}}
+{"id":"gqa:08336748","generation":{"text":"Beige","eos":true,"new_tokens":3}}
+{"id":"gqa:13230509","generation":{"text":"Home base","eos":true,"new_tokens":3}}
+{"id":"gqa:11307695","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:11322492","generation":{"text":"bull","eos":true,"new_tokens":2}}
+{"id":"gqa:05661497","generation":{"text":"Cars and buses","eos":true,"new_tokens":5}}
+{"id":"gqa:14710575","generation":{"text":"Oranges","eos":true,"new_tokens":3}}
+{"id":"gqa:09488535","generation":{"text":"The men","eos":true,"new_tokens":3}}
+{"id":"gqa:15447476","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:12278912","generation":{"text":"white","eos":true,"new_tokens":2}}
+{"id":"gqa:17742024","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:03939020","generation":{"text":"Metal","eos":true,"new_tokens":2}}
+{"id":"gqa:11560656","generation":{"text":"Mugs","eos":true,"new_tokens":3}}
+{"id":"gqa:031067147","generation":{"text":"kuzu","eos":true,"new_tokens":3}}
+{"id":"gqa:1755331","generation":{"text":"Banana","eos":true,"new_tokens":3}}
+{"id":"gqa:19779523","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:08644443","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:01949042","generation":{"text":"Top","eos":true,"new_tokens":2}}
+{"id":"gqa:02747001","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:16201640","generation":{"text":"A man","eos":true,"new_tokens":3}}
+{"id":"gqa:081011201","generation":{"text":"Reykjavik","eos":true,"new_tokens":6}}
+{"id":"gqa:05636111","generation":{"text":"Stop sign","eos":true,"new_tokens":3}}
+{"id":"gqa:04491625","generation":{"text":"Sofa","eos":true,"new_tokens":3}}
+{"id":"gqa:12916918","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:03128993","generation":{"text":"camel","eos":true,"new_tokens":3}}
+{"id":"gqa:12994729","generation":{"text":"The skier","eos":true,"new_tokens":3}}
+{"id":"gqa:00804851","generation":{"text":"Metal","eos":true,"new_tokens":2}}
+{"id":"gqa:02705667","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:07540145","generation":{"text":"red","eos":true,"new_tokens":2}}
+{"id":"gqa:00607198","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:14930358","generation":{"text":"A man in a baseball uniform","eos":true,"new_tokens":7}}
+{"id":"gqa:05676808","generation":{"text":"Traffic lights","eos":true,"new_tokens":3}}
+{"id":"gqa:01892178","generation":{"text":"Metal","eos":true,"new_tokens":2}}
+{"id":"gqa:02308137","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:08135010","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:00880858","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:03795186","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:09270648","generation":{"text":"orange","eos":true,"new_tokens":2}}
+{"id":"gqa:05895743","generation":{"text":"Couch","eos":true,"new_tokens":3}}
+{"id":"gqa:11874593","generation":{"text":"white","eos":true,"new_tokens":2}}
+{"id":"gqa:04304576","generation":{"text":"sheep","eos":true,"new_tokens":3}}
+{"id":"gqa:09315438","generation":{"text":"Concrete","eos":true,"new_tokens":3}}
+{"id":"gqa:08832550","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:18573128","generation":{"text":"Bread and a basket","eos":true,"new_tokens":6}}
+{"id":"gqa:03463823","generation":{"text":"Blue","eos":true,"new_tokens":2}}
+{"id":"gqa:08592941","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:15665873","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:0836953","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:1251934","generation":{"text":"Blue","eos":true,"new_tokens":2}}
+{"id":"gqa:13432913","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:12614897","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:06355972","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:02969586","generation":{"text":"Outdoors","eos":true,"new_tokens":3}}
+{"id":"gqa:0226685","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:12810350","generation":{"text":"Isle of Whales","eos":true,"new_tokens":6}}
+{"id":"gqa:07320207","generation":{"text":"White","eos":true,"new_tokens":2}}
+{"id":"gqa:111051858","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:14913214","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:1229584","generation":{"text":"Bed","eos":true,"new_tokens":2}}
+{"id":"gqa:02998703","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:06677689","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:14146983","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:01588749","generation":{"text":"Wall","eos":true,"new_tokens":2}}
+{"id":"gqa:03999449","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:00627747","generation":{"text":"yes","eos":true,"new_tokens":2}}
+{"id":"gqa:0492998","generation":{"text":"1 meter","eos":true,"new_tokens":3}}
+{"id":"gqa:00902437","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:04369097","generation":{"text":"A woman","eos":true,"new_tokens":3}}
+{"id":"gqa:1711214","generation":{"text":"Ribbon","eos":true,"new_tokens":3}}
+{"id":"gqa:10432819","generation":{"text":"Black","eos":true,"new_tokens":2}}
+{"id":"gqa:04605157","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:09793401","generation":{"text":"Baseball player","eos":true,"new_tokens":4}}
+{"id":"gqa:02677578","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:03288509","generation":{"text":"Smartphone","eos":true,"new_tokens":3}}
+{"id":"gqa:09488815","generation":{"text":"Sandalye","eos":true,"new_tokens":4}}
+{"id":"gqa:18426188","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:13702586","generation":{"text":"Son","eos":true,"new_tokens":2}}
+{"id":"gqa:11271556","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:15483127","generation":{"text":"Tote bag","eos":true,"new_tokens":4}}
+{"id":"gqa:03407804","generation":{"text":"Rifle","eos":true,"new_tokens":4}}
+{"id":"gqa:1955047","generation":{"text":"safety vests","eos":true,"new_tokens":5}}
+{"id":"gqa:03541915","generation":{"text":"Top","eos":true,"new_tokens":2}}
+{"id":"gqa:14858053","generation":{"text":"Black dress","eos":true,"new_tokens":3}}
+{"id":"gqa:17107918","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:04938638","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:13330082","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:04819846","generation":{"text":"Gray","eos":true,"new_tokens":2}}
+{"id":"gqa:07195188","generation":{"text":"Orange","eos":true,"new_tokens":2}}
+{"id":"gqa:0815270","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:101013392","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:02733112","generation":{"text":"A person","eos":true,"new_tokens":3}}
+{"id":"gqa:16936469","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:05443996","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:13663335","generation":{"text":"white","eos":true,"new_tokens":2}}
+{"id":"gqa:13118500","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:12103295","generation":{"text":"oven","eos":true,"new_tokens":2}}
+{"id":"gqa:05111675","generation":{"text":"yes","eos":true,"new_tokens":2}}
+{"id":"gqa:12739598","generation":{"text":"Kitaplık","eos":true,"new_tokens":3}}
+{"id":"gqa:10161115","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:01974263","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:0149542","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:1323452","generation":{"text":"Bread","eos":true,"new_tokens":3}}
+{"id":"gqa:15494362","generation":{"text":"Someone in the background","eos":true,"new_tokens":5}}
+{"id":"gqa:13981170","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:031007774","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:12432116","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:00747969","generation":{"text":"4","eos":true,"new_tokens":2}}
+{"id":"gqa:071003238","generation":{"text":"Someone in the background","eos":true,"new_tokens":5}}
+{"id":"gqa:181032023","generation":{"text":"Sandalye","eos":true,"new_tokens":4}}
+{"id":"gqa:09751969","generation":{"text":"Beach","eos":true,"new_tokens":3}}
+{"id":"gqa:17579223","generation":{"text":"Metal","eos":true,"new_tokens":2}}
+{"id":"gqa:15143944","generation":{"text":"pony","eos":true,"new_tokens":3}}
+{"id":"gqa:17933777","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:09561286","generation":{"text":"Dog","eos":true,"new_tokens":2}}
+{"id":"gqa:18167214","generation":{"text":"brokoli","eos":true,"new_tokens":4}}
+{"id":"gqa:15789478","generation":{"text":"Grass","eos":true,"new_tokens":3}}
+{"id":"gqa:101035758","generation":{"text":"Green","eos":true,"new_tokens":2}}
+{"id":"gqa:10213997","generation":{"text":"bird","eos":true,"new_tokens":2}}
+{"id":"gqa:08707975","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:02312734","generation":{"text":"New York City","eos":true,"new_tokens":4}}
+{"id":"gqa:1733248","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:13168859","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:17783153","generation":{"text":"Behind the horse","eos":true,"new_tokens":4}}
+{"id":"gqa:0331839","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:00804847","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:03298157","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:09720851","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:19640626","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:01601556","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:1424897","generation":{"text":"Jeans","eos":true,"new_tokens":3}}
+{"id":"gqa:02957470","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:08407933","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:05862886","generation":{"text":"Black","eos":true,"new_tokens":2}}
+{"id":"gqa:02257964","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:12581866","generation":{"text":"Couch","eos":true,"new_tokens":3}}
+{"id":"gqa:06212285","generation":{"text":"White","eos":true,"new_tokens":2}}
+{"id":"gqa:17207244","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:07377726","generation":{"text":"chair","eos":true,"new_tokens":2}}
+{"id":"gqa:13837896","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:10763706","generation":{"text":"glasses","eos":true,"new_tokens":3}}
+{"id":"gqa:00803922","generation":{"text":"Home","eos":true,"new_tokens":2}}
+{"id":"gqa:03541326","generation":{"text":"Umbrella","eos":true,"new_tokens":3}}
+{"id":"gqa:05193449","generation":{"text":"Green trucks","eos":true,"new_tokens":3}}
+{"id":"gqa:04940173","generation":{"text":"Silver","eos":true,"new_tokens":2}}
+{"id":"gqa:19621255","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:16415693","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:17939289","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:14432127","generation":{"text":"Right","eos":true,"new_tokens":2}}
+{"id":"gqa:16922131","generation":{"text":"Mounted TV","eos":true,"new_tokens":4}}
+{"id":"gqa:121023850","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:08225180","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:18540618","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:02977072","generation":{"text":"Behind the plane","eos":true,"new_tokens":4}}
+{"id":"gqa:0647915","generation":{"text":"brokoli","eos":true,"new_tokens":4}}
+{"id":"gqa:01777397","generation":{"text":"A lamp","eos":true,"new_tokens":3}}
+{"id":"gqa:10389778","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:11749703","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:01152369","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:07900491","generation":{"text":"Green","eos":true,"new_tokens":2}}
+{"id":"gqa:12951957","generation":{"text":"Biscuit","eos":true,"new_tokens":3}}
+{"id":"gqa:18636949","generation":{"text":"Bed","eos":true,"new_tokens":2}}
+{"id":"gqa:11308441","generation":{"text":"Cattle","eos":true,"new_tokens":3}}
+{"id":"gqa:08140173","generation":{"text":"An athlete","eos":true,"new_tokens":3}}
+{"id":"gqa:07580070","generation":{"text":"A man","eos":true,"new_tokens":3}}
+{"id":"gqa:18946901","generation":{"text":"Laptop","eos":true,"new_tokens":3}}
+{"id":"gqa:04579942","generation":{"text":"A person","eos":true,"new_tokens":3}}
+{"id":"gqa:19723098","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:18646121","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:12731037","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:13899648","generation":{"text":"Batter","eos":true,"new_tokens":3}}
+{"id":"gqa:0294480","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:031003036","generation":{"text":"A clock","eos":true,"new_tokens":3}}
+{"id":"gqa:02653198","generation":{"text":"TV","eos":true,"new_tokens":2}}
+{"id":"gqa:12379974","generation":{"text":"Cabinet","eos":true,"new_tokens":4}}
+{"id":"gqa:19871469","generation":{"text":"green","eos":true,"new_tokens":2}}
+{"id":"gqa:16239937","generation":{"text":"Mango","eos":true,"new_tokens":3}}
+{"id":"gqa:04707174","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:02531822","generation":{"text":"Both are round","eos":true,"new_tokens":4}}
+{"id":"gqa:11576877","generation":{"text":"A laptop computer","eos":true,"new_tokens":4}}
+{"id":"gqa:17197300","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:121041668","generation":{"text":"The city","eos":true,"new_tokens":3}}
+{"id":"gqa:16655526","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:04135532","generation":{"text":"pink","eos":true,"new_tokens":2}}
+{"id":"gqa:12581868","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:01422856","generation":{"text":"A woman in a tennis match","eos":true,"new_tokens":7}}
+{"id":"gqa:19872690","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:17694473","generation":{"text":"Black","eos":true,"new_tokens":2}}
+{"id":"gqa:02247532","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:1194006","generation":{"text":"Fence","eos":true,"new_tokens":3}}
+{"id":"gqa:18153368","generation":{"text":"Rainy","eos":true,"new_tokens":3}}
+{"id":"gqa:15290675","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:02686904","generation":{"text":"A woman","eos":true,"new_tokens":3}}
+{"id":"gqa:17516202","generation":{"text":"Bistro plates and wine glasses","eos":true,"new_tokens":8}}
+{"id":"gqa:1931734","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:12891935","generation":{"text":"Microwave oven","eos":true,"new_tokens":4}}
+{"id":"gqa:01165415","generation":{"text":"yes","eos":true,"new_tokens":2}}
+{"id":"gqa:17587438","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:05440339","generation":{"text":"Flag","eos":true,"new_tokens":2}}
+{"id":"gqa:11781083","generation":{"text":"On the right","eos":true,"new_tokens":4}}
+{"id":"gqa:04675626","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:16930635","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:13611225","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:13816172","generation":{"text":"People","eos":true,"new_tokens":2}}
+{"id":"gqa:19808114","generation":{"text":"Book","eos":true,"new_tokens":2}}
+{"id":"gqa:13353590","generation":{"text":"elephant","eos":true,"new_tokens":4}}
+{"id":"gqa:19269725","generation":{"text":"Birds","eos":true,"new_tokens":3}}
+{"id":"gqa:18655636","generation":{"text":"Dust cover","eos":true,"new_tokens":4}}
+{"id":"gqa:01294432","generation":{"text":"The umpire","eos":true,"new_tokens":3}}
+{"id":"gqa:17169383","generation":{"text":"top","eos":true,"new_tokens":2}}
+{"id":"gqa:02865049","generation":{"text":"bottom","eos":true,"new_tokens":2}}
+{"id":"gqa:15582182","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:1234915","generation":{"text":"Medium","eos":true,"new_tokens":2}}
+{"id":"gqa:0878115","generation":{"text":"Green and yellow dress","eos":true,"new_tokens":5}}
+{"id":"gqa:13381898","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:14131291","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:0117176","generation":{"text":"bread","eos":true,"new_tokens":2}}
+{"id":"gqa:16454588","generation":{"text":"Body","eos":true,"new_tokens":2}}
+{"id":"gqa:151015896","generation":{"text":"Chinese characters","eos":true,"new_tokens":3}}
+{"id":"gqa:19453338","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:06215733","generation":{"text":"Horse fence","eos":true,"new_tokens":4}}
+{"id":"gqa:1463259","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:19402503","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:11193039","generation":{"text":"Tote bag","eos":true,"new_tokens":4}}
+{"id":"gqa:00564297","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:0648157","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:10432749","generation":{"text":"A picture","eos":true,"new_tokens":3}}
+{"id":"gqa:00578542","generation":{"text":"Cardboard","eos":true,"new_tokens":3}}
+{"id":"gqa:191040706","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:04254279","generation":{"text":"bottom","eos":true,"new_tokens":2}}
+{"id":"gqa:16281936","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:111042356","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:151016197","generation":{"text":"A man","eos":true,"new_tokens":3}}
+{"id":"gqa:141006806","generation":{"text":"yes","eos":true,"new_tokens":2}}
+{"id":"gqa:0564427","generation":{"text":"Tractor","eos":true,"new_tokens":3}}
+{"id":"gqa:07824311","generation":{"text":"kitaplık","eos":true,"new_tokens":3}}
+{"id":"gqa:1442103","generation":{"text":"Small","eos":true,"new_tokens":2}}
+{"id":"gqa:12697733","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:15777434","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:14432256","generation":{"text":"yes","eos":true,"new_tokens":2}}
+{"id":"gqa:03959848","generation":{"text":"Sunny","eos":true,"new_tokens":3}}
+{"id":"gqa:12225033","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:16222523","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:15476669","generation":{"text":"Holes and dots","eos":true,"new_tokens":5}}
+{"id":"gqa:161016428","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:17217188","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:17583009","generation":{"text":"T-shirt and jeans","eos":true,"new_tokens":5}}
+{"id":"gqa:12931119","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:11524297","generation":{"text":"Duvet","eos":true,"new_tokens":4}}
+{"id":"gqa:05272529","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:04890962","generation":{"text":"A man","eos":true,"new_tokens":3}}
+{"id":"gqa:10960303","generation":{"text":"Truck","eos":true,"new_tokens":3}}
+{"id":"gqa:1013396","generation":{"text":"A man","eos":true,"new_tokens":3}}
+{"id":"gqa:16312728","generation":{"text":"Refrigerator","eos":true,"new_tokens":5}}
+{"id":"gqa:031016722","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:02475278","generation":{"text":"Right","eos":true,"new_tokens":2}}
+{"id":"gqa:16827597","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:18229270","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:111020361","generation":{"text":"Blue","eos":true,"new_tokens":2}}
+{"id":"gqa:18641072","generation":{"text":"duck","eos":true,"new_tokens":2}}
+{"id":"gqa:00905165","generation":{"text":"Varnish","eos":true,"new_tokens":4}}
+{"id":"gqa:19808973","generation":{"text":"town","eos":true,"new_tokens":2}}
+{"id":"gqa:17536564","generation":{"text":"zürafa","eos":true,"new_tokens":4}}
+{"id":"gqa:14494959","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:12416702","generation":{"text":"Monkey","eos":true,"new_tokens":2}}
+{"id":"gqa:00462383","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:05832460","generation":{"text":"New York","eos":true,"new_tokens":3}}
+{"id":"gqa:03450792","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:00137893","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:06980154","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:12514637","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:00715184","generation":{"text":"Sandalye","eos":true,"new_tokens":4}}
+{"id":"gqa:13317853","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:11751837","generation":{"text":"horse","eos":true,"new_tokens":2}}
+{"id":"gqa:15394325","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:0297790","generation":{"text":"Black","eos":true,"new_tokens":2}}
+{"id":"gqa:06618262","generation":{"text":"A teddy bear","eos":true,"new_tokens":5}}
+{"id":"gqa:101022537","generation":{"text":"yellow","eos":true,"new_tokens":2}}
+{"id":"gqa:11563631","generation":{"text":"white","eos":true,"new_tokens":2}}
+{"id":"gqa:11606620","generation":{"text":"brown","eos":true,"new_tokens":2}}
+{"id":"gqa:14908302","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:11857705","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:12501633","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:13195277","generation":{"text":"Someone in the crowd","eos":true,"new_tokens":5}}
+{"id":"gqa:06148704","generation":{"text":"Huge","eos":true,"new_tokens":3}}
+{"id":"gqa:0735144","generation":{"text":"fence","eos":true,"new_tokens":3}}
+{"id":"gqa:05575272","generation":{"text":"White","eos":true,"new_tokens":2}}
+{"id":"gqa:15385138","generation":{"text":"Cooking utensils","eos":true,"new_tokens":5}}
+{"id":"gqa:16747760","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:0366032","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:07588125","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:03288352","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:19836757","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:131024903","generation":{"text":"LEGO®","eos":true,"new_tokens":4}}
+{"id":"gqa:07184644","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:09364230","generation":{"text":"Pitchers","eos":true,"new_tokens":3}}
+{"id":"gqa:02845507","generation":{"text":"bus","eos":true,"new_tokens":2}}
+{"id":"gqa:0766464","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:0327057","generation":{"text":"Brokoli","eos":true,"new_tokens":4}}
+{"id":"gqa:08700817","generation":{"text":"cow","eos":true,"new_tokens":2}}
+{"id":"gqa:10324944","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:02848417","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:14578697","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:05656445","generation":{"text":"Wicker","eos":true,"new_tokens":3}}
+{"id":"gqa:07721280","generation":{"text":"Umbrella","eos":true,"new_tokens":3}}
+{"id":"gqa:08818782","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:03196334","generation":{"text":"The player","eos":true,"new_tokens":3}}
+{"id":"gqa:01966961","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:08289061","generation":{"text":"Color","eos":true,"new_tokens":2}}
+{"id":"gqa:12241441","generation":{"text":"Bottles of perfume","eos":true,"new_tokens":6}}
+{"id":"gqa:133097","generation":{"text":"A woman","eos":true,"new_tokens":3}}
+{"id":"gqa:01895361","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:0864090","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:07182659","generation":{"text":"Water bottle","eos":true,"new_tokens":3}}
+{"id":"gqa:17726649","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:04987269","generation":{"text":"School bus","eos":true,"new_tokens":3}}
+{"id":"gqa:05295288","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:07833741","generation":{"text":"Green","eos":true,"new_tokens":2}}
+{"id":"gqa:191005986","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:10980710","generation":{"text":"Behind","eos":true,"new_tokens":2}}
+{"id":"gqa:06314472","generation":{"text":"Barn","eos":true,"new_tokens":2}}
+{"id":"gqa:19832883","generation":{"text":"A man","eos":true,"new_tokens":3}}
+{"id":"gqa:05217720","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:17583177","generation":{"text":"Red","eos":true,"new_tokens":2}}
+{"id":"gqa:15516521","generation":{"text":"chairs","eos":true,"new_tokens":3}}
+{"id":"gqa:1755859","generation":{"text":"A person","eos":true,"new_tokens":3}}
+{"id":"gqa:19443305","generation":{"text":"Brown mud","eos":true,"new_tokens":3}}
+{"id":"gqa:11844813","generation":{"text":"rhino","eos":true,"new_tokens":3}}
+{"id":"gqa:16946084","generation":{"text":"Teddy bears and a blue toy","eos":true,"new_tokens":8}}
+{"id":"gqa:03737585","generation":{"text":"Metal","eos":true,"new_tokens":2}}
+{"id":"gqa:07603532","generation":{"text":"Bookshelf","eos":true,"new_tokens":3}}
+{"id":"gqa:18812643","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:07317310","generation":{"text":"Benches","eos":true,"new_tokens":3}}
+{"id":"gqa:061046875","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:13248093","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:13777397","generation":{"text":"Baking powder","eos":true,"new_tokens":4}}
+{"id":"gqa:03150466","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:03799748","generation":{"text":"Blue shirt","eos":true,"new_tokens":3}}
+{"id":"gqa:00608355","generation":{"text":"Gare de Lyon","eos":true,"new_tokens":5}}
+{"id":"gqa:0459226","generation":{"text":"In the trash","eos":true,"new_tokens":4}}
+{"id":"gqa:09889157","generation":{"text":"A person","eos":true,"new_tokens":3}}
+{"id":"gqa:01965821","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:08287757","generation":{"text":"Sandy","eos":true,"new_tokens":3}}
+{"id":"gqa:13167676","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:09344473","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:00324606","generation":{"text":"Frisbee","eos":true,"new_tokens":4}}
+{"id":"gqa:14706975","generation":{"text":"Bebek arabası","eos":true,"new_tokens":3}}
+{"id":"gqa:0450790","generation":{"text":"Black jacket","eos":true,"new_tokens":3}}
+{"id":"gqa:04969121","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:05299621","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:03948503","generation":{"text":"Banana","eos":true,"new_tokens":3}}
+{"id":"gqa:16719049","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:07475106","generation":{"text":"Cloudy","eos":true,"new_tokens":3}}
+{"id":"gqa:10770321","generation":{"text":"kamyon","eos":true,"new_tokens":3}}
+{"id":"gqa:11190242","generation":{"text":"Track","eos":true,"new_tokens":2}}
+{"id":"gqa:0297719","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:03940934","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:10345695","generation":{"text":"Player hitting the ball","eos":true,"new_tokens":5}}
+{"id":"gqa:13330246","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:17114132","generation":{"text":"gray","eos":true,"new_tokens":2}}
+{"id":"gqa:17889843","generation":{"text":"Fridge","eos":true,"new_tokens":3}}
+{"id":"gqa:17253303","generation":{"text":"kamyon","eos":true,"new_tokens":3}}
+{"id":"gqa:07170749","generation":{"text":"Right","eos":true,"new_tokens":2}}
+{"id":"gqa:16464373","generation":{"text":"cat","eos":true,"new_tokens":2}}
+{"id":"gqa:07665783","generation":{"text":"Droplets of water","eos":true,"new_tokens":6}}
+{"id":"gqa:04255646","generation":{"text":"He","eos":true,"new_tokens":2}}
+{"id":"gqa:04388491","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:18100506","generation":{"text":"Right","eos":true,"new_tokens":2}}
+{"id":"gqa:05753891","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:18719669","generation":{"text":"Harbor","eos":true,"new_tokens":3}}
+{"id":"gqa:171017864","generation":{"text":"Jacket","eos":true,"new_tokens":3}}
+{"id":"gqa:01777368","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:08918420","generation":{"text":"Cloudy","eos":true,"new_tokens":3}}
+{"id":"gqa:01275104","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:10734849","generation":{"text":"Toast","eos":true,"new_tokens":2}}
+{"id":"gqa:06725239","generation":{"text":"cow","eos":true,"new_tokens":2}}
+{"id":"gqa:13325369","generation":{"text":"elephant","eos":true,"new_tokens":4}}
+{"id":"gqa:10775896","generation":{"text":"Rock formation","eos":true,"new_tokens":3}}
+{"id":"gqa:19397777","generation":{"text":"Refrigerator","eos":true,"new_tokens":5}}
+{"id":"gqa:15568770","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:17822409","generation":{"text":"yes","eos":true,"new_tokens":2}}
+{"id":"gqa:12818530","generation":{"text":"top","eos":true,"new_tokens":2}}
+{"id":"gqa:16925862","generation":{"text":"bus","eos":true,"new_tokens":2}}
+{"id":"gqa:01294552","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:01657089","generation":{"text":"Gentleman","eos":true,"new_tokens":3}}
+{"id":"gqa:02667862","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:00159072","generation":{"text":"Bananas and grapes","eos":true,"new_tokens":5}}
+{"id":"gqa:1968824","generation":{"text":"stuffed bear","eos":true,"new_tokens":4}}
+{"id":"gqa:00760646","generation":{"text":"Pitcher to throw ball","eos":true,"new_tokens":6}}
+{"id":"gqa:10599904","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:03264999","generation":{"text":"Tattoos","eos":true,"new_tokens":3}}
+{"id":"gqa:03437290","generation":{"text":"Turuncu","eos":true,"new_tokens":3}}
+{"id":"gqa:06689371","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:00300193","generation":{"text":"elephant","eos":true,"new_tokens":4}}
+{"id":"gqa:05838555","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:05546003","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:02849242","generation":{"text":"zürafa","eos":true,"new_tokens":4}}
+{"id":"gqa:12950282","generation":{"text":"blue","eos":true,"new_tokens":2}}
+{"id":"gqa:1827753","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:0735742","generation":{"text":"Bottle","eos":true,"new_tokens":3}}
+{"id":"gqa:04234453","generation":{"text":"bookcase","eos":true,"new_tokens":3}}
+{"id":"gqa:171044486","generation":{"text":"pink","eos":true,"new_tokens":2}}
+{"id":"gqa:02914348","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:02320959","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:01600709","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:07472806","generation":{"text":"Kitchen counter","eos":true,"new_tokens":4}}
+{"id":"gqa:06451679","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:04172697","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:15159481","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:07470276","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:10517935","generation":{"text":"Dog","eos":true,"new_tokens":2}}
+{"id":"gqa:01435564","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:14274545","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:02548381","generation":{"text":"Red lid","eos":true,"new_tokens":3}}
+{"id":"gqa:061022729","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:00627895","generation":{"text":"White","eos":true,"new_tokens":2}}
+{"id":"gqa:08492826","generation":{"text":"Gri","eos":true,"new_tokens":3}}
+{"id":"gqa:001035210","generation":{"text":"Sandalye","eos":true,"new_tokens":4}}
+{"id":"gqa:13636548","generation":{"text":"Player wearing socks","eos":true,"new_tokens":4}}
+{"id":"gqa:09836496","generation":{"text":"A park bench","eos":true,"new_tokens":4}}
+{"id":"gqa:1542389","generation":{"text":"A white shirt","eos":true,"new_tokens":4}}
+{"id":"gqa:08255871","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:05819391","generation":{"text":"A view of a person riding a surfboard in the middle","eos":false,"new_tokens":12}}
+{"id":"gqa:11311016","generation":{"text":"Television","eos":true,"new_tokens":2}}
+{"id":"gqa:17268484","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:11593784","generation":{"text":"Bed","eos":true,"new_tokens":2}}
+{"id":"gqa:12358036","generation":{"text":"Right","eos":true,"new_tokens":2}}
+{"id":"gqa:131020607","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:08416219","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:03266954","generation":{"text":"Small","eos":true,"new_tokens":2}}
+{"id":"gqa:0837591","generation":{"text":"Right","eos":true,"new_tokens":2}}
+{"id":"gqa:051025418","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:16371976","generation":{"text":"bird","eos":true,"new_tokens":2}}
+{"id":"gqa:19396998","generation":{"text":"Wi-Fi","eos":true,"new_tokens":3}}
+{"id":"gqa:12687501","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:0693870","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:0986832","generation":{"text":"Red","eos":true,"new_tokens":2}}
+{"id":"gqa:16551328","generation":{"text":"Player 6","eos":true,"new_tokens":4}}
+{"id":"gqa:11764614","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:17268683","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:14486587","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:01675647","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:18668441","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:061046611","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:16424421","generation":{"text":"cat","eos":true,"new_tokens":2}}
+{"id":"gqa:09617907","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:18590969","generation":{"text":"Antique","eos":true,"new_tokens":3}}
+{"id":"gqa:09355770","generation":{"text":"Black","eos":true,"new_tokens":2}}
+{"id":"gqa:18995802","generation":{"text":"Blue","eos":true,"new_tokens":2}}
+{"id":"gqa:15769993","generation":{"text":"oven","eos":true,"new_tokens":2}}
+{"id":"gqa:03987069","generation":{"text":"Latex","eos":true,"new_tokens":3}}
+{"id":"gqa:04345866","generation":{"text":"The child","eos":true,"new_tokens":3}}
+{"id":"gqa:0698979","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:14279258","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:1887741","generation":{"text":"Resort","eos":true,"new_tokens":3}}
+{"id":"gqa:06270759","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:15551605","generation":{"text":"Buses and cars","eos":true,"new_tokens":5}}
+{"id":"gqa:03211417","generation":{"text":"Red","eos":true,"new_tokens":2}}
+{"id":"gqa:08132376","generation":{"text":"Paper clip","eos":true,"new_tokens":3}}
+{"id":"gqa:18925122","generation":{"text":"Television","eos":true,"new_tokens":2}}
+{"id":"gqa:068765","generation":{"text":"Meat","eos":true,"new_tokens":3}}
+{"id":"gqa:15967898","generation":{"text":"Furniture","eos":true,"new_tokens":4}}
+{"id":"gqa:08410100","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:12140602","generation":{"text":"smartphone","eos":true,"new_tokens":3}}
+{"id":"gqa:02211672","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:12425040","generation":{"text":"white","eos":true,"new_tokens":2}}
+{"id":"gqa:16581563","generation":{"text":"sandalye","eos":true,"new_tokens":4}}
+{"id":"gqa:04225408","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:12655813","generation":{"text":"Truck","eos":true,"new_tokens":3}}
+{"id":"gqa:15485520","generation":{"text":"Right","eos":true,"new_tokens":2}}
+{"id":"gqa:02133651","generation":{"text":"Brick","eos":true,"new_tokens":3}}
+{"id":"gqa:15781737","generation":{"text":"Giysi ve mutfak eşyaları","eos":true,"new_tokens":7}}
+{"id":"gqa:13695907","generation":{"text":"Kites","eos":true,"new_tokens":3}}
+{"id":"gqa:02914766","generation":{"text":"Black","eos":true,"new_tokens":2}}
+{"id":"gqa:08460553","generation":{"text":"Wood","eos":true,"new_tokens":2}}
+{"id":"gqa:15777236","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:01836348","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:13481086","generation":{"text":"Boat","eos":true,"new_tokens":3}}
+{"id":"gqa:00470698","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:11737618","generation":{"text":"Wood","eos":true,"new_tokens":2}}
+{"id":"gqa:04864204","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:05149102","generation":{"text":"monitors","eos":true,"new_tokens":3}}
+{"id":"gqa:0577612","generation":{"text":"The man in the black shirt","eos":true,"new_tokens":7}}
+{"id":"gqa:13811209","generation":{"text":"Television","eos":true,"new_tokens":2}}
+{"id":"gqa:19473027","generation":{"text":"A man","eos":true,"new_tokens":3}}
+{"id":"gqa:18175315","generation":{"text":"Red","eos":true,"new_tokens":2}}
+{"id":"gqa:11414643","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:02629186","generation":{"text":"Right","eos":true,"new_tokens":2}}
+{"id":"gqa:03738740","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:05104610","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:11283742","generation":{"text":"A person","eos":true,"new_tokens":3}}
+{"id":"gqa:01588504","generation":{"text":"Chess game","eos":true,"new_tokens":4}}
+{"id":"gqa:05833153","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:14794864","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:06463479","generation":{"text":"Rust-colored pottery shards","eos":true,"new_tokens":6}}
+{"id":"gqa:10919252","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:08554869","generation":{"text":"Smartphones","eos":true,"new_tokens":3}}
+{"id":"gqa:06116036","generation":{"text":"elephant","eos":true,"new_tokens":4}}
+{"id":"gqa:10378670","generation":{"text":"Green","eos":true,"new_tokens":2}}
+{"id":"gqa:16177670","generation":{"text":"Ceket","eos":true,"new_tokens":3}}
+{"id":"gqa:1463624","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:09488560","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:05105063","generation":{"text":"Laptop","eos":true,"new_tokens":3}}
+{"id":"gqa:06143940","generation":{"text":"Spectator","eos":true,"new_tokens":3}}
+{"id":"gqa:10417086","generation":{"text":"Vase","eos":true,"new_tokens":3}}
+{"id":"gqa:0881146","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:13598461","generation":{"text":"Television","eos":true,"new_tokens":2}}
+{"id":"gqa:13688888","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:15633028","generation":{"text":"Sandalye","eos":true,"new_tokens":4}}
+{"id":"gqa:01304004","generation":{"text":"A hat","eos":true,"new_tokens":3}}
+{"id":"gqa:11850492","generation":{"text":"Traffic sign","eos":true,"new_tokens":3}}
+{"id":"gqa:11742654","generation":{"text":"Silver","eos":true,"new_tokens":2}}
+{"id":"gqa:14986058","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:18104758","generation":{"text":"Blacklight poster","eos":true,"new_tokens":4}}
+{"id":"gqa:16815628","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:08605236","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:191028619","generation":{"text":"A skier","eos":true,"new_tokens":3}}
+{"id":"gqa:11715879","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:05847842","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:14806615","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:13744382","generation":{"text":"Railway platform","eos":true,"new_tokens":4}}
+{"id":"gqa:03243895","generation":{"text":"Bagel","eos":true,"new_tokens":3}}
+{"id":"gqa:16960722","generation":{"text":"Airport","eos":true,"new_tokens":3}}
+{"id":"gqa:02219786","generation":{"text":"brown","eos":true,"new_tokens":2}}
+{"id":"gqa:02135387","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:19456357","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:00523694","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:06534781","generation":{"text":"Vanity and sink","eos":true,"new_tokens":5}}
+{"id":"gqa:01244717","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:13831850","generation":{"text":"zürafa","eos":true,"new_tokens":4}}
+{"id":"gqa:12880736","generation":{"text":"Motorcycle","eos":true,"new_tokens":3}}
+{"id":"gqa:01938634","generation":{"text":"With umbrellas","eos":true,"new_tokens":5}}
+{"id":"gqa:17588523","generation":{"text":"A player","eos":true,"new_tokens":3}}
+{"id":"gqa:0517823","generation":{"text":"Clock","eos":true,"new_tokens":2}}
+{"id":"gqa:14445878","generation":{"text":"table","eos":true,"new_tokens":2}}
+{"id":"gqa:03322654","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:12207596","generation":{"text":"Bear","eos":true,"new_tokens":2}}
+{"id":"gqa:02752248","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:00958250","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:01856068","generation":{"text":"White","eos":true,"new_tokens":2}}
+{"id":"gqa:03310762","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:19388298","generation":{"text":"cat","eos":true,"new_tokens":2}}
+{"id":"gqa:1592921","generation":{"text":"Shape","eos":true,"new_tokens":2}}
+{"id":"gqa:06930405","generation":{"text":"Park","eos":true,"new_tokens":2}}
+{"id":"gqa:07598858","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:13936646","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:13421850","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:18273654","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:07470012","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:11942309","generation":{"text":"zebra","eos":true,"new_tokens":3}}
+{"id":"gqa:18181555","generation":{"text":"Bagel","eos":true,"new_tokens":3}}
+{"id":"gqa:19110027","generation":{"text":"Near the tree","eos":true,"new_tokens":4}}
+{"id":"gqa:111015861","generation":{"text":"yes","eos":true,"new_tokens":2}}
+{"id":"gqa:16740941","generation":{"text":"cars","eos":true,"new_tokens":2}}
+{"id":"gqa:05609546","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:03566384","generation":{"text":"Cabinets","eos":true,"new_tokens":4}}
+{"id":"gqa:00390190","generation":{"text":"Black and white cat","eos":true,"new_tokens":5}}
+{"id":"gqa:011021720","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:19805864","generation":{"text":"Ketchup","eos":true,"new_tokens":4}}
+{"id":"gqa:12563844","generation":{"text":"Jacket","eos":true,"new_tokens":3}}
+{"id":"gqa:16806651","generation":{"text":"White","eos":true,"new_tokens":2}}
+{"id":"gqa:00898083","generation":{"text":"train","eos":true,"new_tokens":2}}
+{"id":"gqa:00224021","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:03769686","generation":{"text":"On the sand, near the water","eos":true,"new_tokens":8}}
+{"id":"gqa:061002119","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:02409398","generation":{"text":"Duck","eos":true,"new_tokens":3}}
+{"id":"gqa:17829286","generation":{"text":"bottom","eos":true,"new_tokens":2}}
+{"id":"gqa:1872917","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:01705972","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:06481694","generation":{"text":"Blue","eos":true,"new_tokens":2}}
+{"id":"gqa:08928473","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:19111021","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:051012390","generation":{"text":"An indoor view of a red and white striped tente with","eos":false,"new_tokens":12}}
+{"id":"gqa:00706795","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:16757796","generation":{"text":"Porter","eos":true,"new_tokens":3}}
+{"id":"gqa:04490794","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:18426217","generation":{"text":"zebra","eos":true,"new_tokens":3}}
+{"id":"gqa:00307466","generation":{"text":"Light-colored","eos":true,"new_tokens":3}}
+{"id":"gqa:17169370","generation":{"text":"Red","eos":true,"new_tokens":2}}
+{"id":"gqa:191016518","generation":{"text":"Boat","eos":true,"new_tokens":3}}
+{"id":"gqa:14630355","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:16410111","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:18168860","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:0286686","generation":{"text":"Alarm clock","eos":true,"new_tokens":3}}
+{"id":"gqa:10212296","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:02410","generation":{"text":"Projector","eos":true,"new_tokens":3}}
+{"id":"gqa:141034916","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:13113024","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:1251946","generation":{"text":"Behind the vehicle","eos":true,"new_tokens":4}}
+{"id":"gqa:0511772","generation":{"text":"A bag of soccer balls","eos":true,"new_tokens":6}}
+{"id":"gqa:11968019","generation":{"text":"A skier","eos":true,"new_tokens":3}}
+{"id":"gqa:00975988","generation":{"text":"The person","eos":true,"new_tokens":3}}
+{"id":"gqa:19609246","generation":{"text":"Yellow frisbee","eos":true,"new_tokens":5}}
+{"id":"gqa:07469404","generation":{"text":"no","eos":true,"new_tokens":2}}
+{"id":"gqa:10872672","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:01949863","generation":{"text":"laptop","eos":true,"new_tokens":3}}
+{"id":"gqa:16673240","generation":{"text":"A pink dress","eos":true,"new_tokens":4}}
+{"id":"gqa:16270080","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:0623948","generation":{"text":"blue","eos":true,"new_tokens":2}}
+{"id":"gqa:11389587","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:01162816","generation":{"text":"Top","eos":true,"new_tokens":2}}
+{"id":"gqa:08417831","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:00576810","generation":{"text":"orange","eos":true,"new_tokens":2}}
+{"id":"gqa:14913385","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:0156683","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:14225094","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:03869796","generation":{"text":"Sunny","eos":true,"new_tokens":3}}
+{"id":"gqa:11986189","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:06589153","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:02106181","generation":{"text":"A person riding a bike on a road with a red stop","eos":false,"new_tokens":12}}
+{"id":"gqa:08691893","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:06148577","generation":{"text":"Truck","eos":true,"new_tokens":3}}
+{"id":"gqa:07429246","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:09519963","generation":{"text":"Bird","eos":true,"new_tokens":2}}
+{"id":"gqa:08195404","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:19474722","generation":{"text":"Daisy","eos":true,"new_tokens":3}}
+{"id":"gqa:0356362","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:08894745","generation":{"text":"Right","eos":true,"new_tokens":2}}
+{"id":"gqa:15921808","generation":{"text":"Right","eos":true,"new_tokens":2}}
+{"id":"gqa:04503130","generation":{"text":"Donat","eos":true,"new_tokens":3}}
+{"id":"gqa:14863243","generation":{"text":"Iced coffee","eos":true,"new_tokens":4}}
+{"id":"gqa:07313569","generation":{"text":"Ceket","eos":true,"new_tokens":3}}
+{"id":"gqa:08460461","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:18300392","generation":{"text":"Microwave oven","eos":true,"new_tokens":4}}
+{"id":"gqa:13159264","generation":{"text":"Brokoli","eos":true,"new_tokens":4}}
+{"id":"gqa:16806612","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:14165633","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:11862361","generation":{"text":"Strawberry Dream","eos":true,"new_tokens":5}}
+{"id":"gqa:03539265","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:13979672","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:02705678","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:06417993","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:02301645","generation":{"text":"Full","eos":true,"new_tokens":2}}
+{"id":"gqa:1797292","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:0878039","generation":{"text":"Orange","eos":true,"new_tokens":2}}
+{"id":"gqa:11765804","generation":{"text":"Smartphone","eos":true,"new_tokens":3}}
+{"id":"gqa:04610648","generation":{"text":"clock","eos":true,"new_tokens":2}}
+{"id":"gqa:14144049","generation":{"text":"Black and red motorcycle suit","eos":true,"new_tokens":6}}
+{"id":"gqa:02551337","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:11679484","generation":{"text":"A man in a black wetsuit surfing a wave.","eos":false,"new_tokens":12}}
+{"id":"gqa:18587440","generation":{"text":"Denim","eos":true,"new_tokens":3}}
+{"id":"gqa:05189041","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:04861297","generation":{"text":"Jalapeno pepper","eos":true,"new_tokens":6}}
+{"id":"gqa:09740862","generation":{"text":"Bookshelf","eos":true,"new_tokens":3}}
+{"id":"gqa:19960679","generation":{"text":"Brown","eos":true,"new_tokens":2}}
+{"id":"gqa:17877181","generation":{"text":"car","eos":true,"new_tokens":2}}
+{"id":"gqa:0824990","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:16230003","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:06376918","generation":{"text":"Blue","eos":true,"new_tokens":2}}
+{"id":"gqa:13796296","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:00588813","generation":{"text":"Two people","eos":true,"new_tokens":3}}
+{"id":"gqa:08225315","generation":{"text":"Blue","eos":true,"new_tokens":2}}
+{"id":"gqa:08792553","generation":{"text":"Open","eos":true,"new_tokens":2}}
+{"id":"gqa:10302119","generation":{"text":"Top","eos":true,"new_tokens":2}}
+{"id":"gqa:17585711","generation":{"text":"kağıt","eos":true,"new_tokens":3}}
+{"id":"gqa:12909501","generation":{"text":"Red","eos":true,"new_tokens":2}}
+{"id":"gqa:13906151","generation":{"text":"Bikes","eos":true,"new_tokens":3}}
+{"id":"gqa:08540605","generation":{"text":"zebra","eos":true,"new_tokens":4}}
+{"id":"gqa:02774629","generation":{"text":"A slice of bread","eos":true,"new_tokens":5}}
+{"id":"gqa:151015627","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:14743550","generation":{"text":"Leaning on the bench","eos":true,"new_tokens":6}}
+{"id":"gqa:12164220","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:09495199","generation":{"text":"Gale","eos":true,"new_tokens":3}}
+{"id":"gqa:051033185","generation":{"text":"Racket","eos":true,"new_tokens":3}}
+{"id":"gqa:07513207","generation":{"text":"Horse","eos":true,"new_tokens":3}}
+{"id":"gqa:08519412","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:09427289","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:118029","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:03869048","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:04632470","generation":{"text":"yes","eos":true,"new_tokens":2}}
+{"id":"gqa:11179644","generation":{"text":"A man","eos":true,"new_tokens":3}}
+{"id":"gqa:12283009","generation":{"text":"tablet","eos":true,"new_tokens":3}}
+{"id":"gqa:06103346","generation":{"text":"Red","eos":true,"new_tokens":2}}
+{"id":"gqa:10109799","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:11554463","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:04994144","generation":{"text":"Behind the people","eos":true,"new_tokens":4}}
+{"id":"gqa:02185337","generation":{"text":"Empty","eos":true,"new_tokens":2}}
+{"id":"gqa:10508825","generation":{"text":"Short","eos":true,"new_tokens":2}}
+{"id":"gqa:19257569","generation":{"text":"Blue","eos":true,"new_tokens":2}}
+{"id":"gqa:14963566","generation":{"text":"Box of suitcases","eos":true,"new_tokens":5}}
+{"id":"gqa:13876909","generation":{"text":"Toilets","eos":true,"new_tokens":4}}
+{"id":"gqa:08132309","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:13151310","generation":{"text":"cat","eos":true,"new_tokens":2}}
+{"id":"gqa:16235152","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:09199280","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:13168155","generation":{"text":"Tuxedo","eos":true,"new_tokens":4}}
+{"id":"gqa:15261785","generation":{"text":"white ostrich","eos":true,"new_tokens":4}}
+{"id":"gqa:171014444","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:09576667","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:05660606","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:00665875","generation":{"text":"Marul","eos":true,"new_tokens":3}}
+{"id":"gqa:081009501","generation":{"text":"red","eos":true,"new_tokens":2}}
+{"id":"gqa:08776100","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:18300321","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:06614718","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:051042060","generation":{"text":"Girl","eos":true,"new_tokens":2}}
+{"id":"gqa:02250984","generation":{"text":"Leafy green","eos":true,"new_tokens":4}}
+{"id":"gqa:15124452","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:10326648","generation":{"text":"Metal","eos":true,"new_tokens":2}}
+{"id":"gqa:11878723","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:09296794","generation":{"text":"Kasaba meydanı","eos":true,"new_tokens":4}}
+{"id":"gqa:05748257","generation":{"text":"A table","eos":true,"new_tokens":3}}
+{"id":"gqa:02866679","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:061026999","generation":{"text":"Wood","eos":true,"new_tokens":2}}
+{"id":"gqa:19692216","generation":{"text":"A hat","eos":true,"new_tokens":3}}
+{"id":"gqa:10816769","generation":{"text":"A clock tower","eos":true,"new_tokens":4}}
+{"id":"gqa:17949832","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:05946396","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:03295057","generation":{"text":"Television","eos":true,"new_tokens":2}}
+{"id":"gqa:10754039","generation":{"text":"Lake","eos":true,"new_tokens":2}}
+{"id":"gqa:16306136","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:16885488","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:03101644","generation":{"text":"Bedside table","eos":true,"new_tokens":4}}
+{"id":"gqa:01177938","generation":{"text":"Pitch umpire","eos":true,"new_tokens":3}}
+{"id":"gqa:08665732","generation":{"text":"The person","eos":true,"new_tokens":3}}
+{"id":"gqa:09576675","generation":{"text":"Towels","eos":true,"new_tokens":3}}
+{"id":"gqa:17583119","generation":{"text":"Pedestrian crossing sign","eos":true,"new_tokens":5}}
+{"id":"gqa:05618211","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:09614473","generation":{"text":"SUV","eos":true,"new_tokens":3}}
+{"id":"gqa:133237","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:1638593","generation":{"text":"Fried rice","eos":true,"new_tokens":3}}
+{"id":"gqa:10376015","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:06588622","generation":{"text":"bed","eos":true,"new_tokens":2}}
+{"id":"gqa:14138622","generation":{"text":"A child","eos":true,"new_tokens":3}}
+{"id":"gqa:08707933","generation":{"text":"On the ground","eos":true,"new_tokens":4}}
+{"id":"gqa:03389218","generation":{"text":"sheep","eos":true,"new_tokens":3}}
+{"id":"gqa:11720224","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:10255631","generation":{"text":"A woman","eos":true,"new_tokens":3}}
+{"id":"gqa:19772848","generation":{"text":"Someone","eos":true,"new_tokens":2}}
+{"id":"gqa:08438381","generation":{"text":"Black laptops","eos":true,"new_tokens":3}}
+{"id":"gqa:13495077","generation":{"text":"Cabinet","eos":true,"new_tokens":4}}
+{"id":"gqa:19773958","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:00698767","generation":{"text":"brokoli","eos":true,"new_tokens":4}}
+{"id":"gqa:00258058","generation":{"text":"SUV","eos":true,"new_tokens":3}}
+{"id":"gqa:13482917","generation":{"text":"blue","eos":true,"new_tokens":2}}
+{"id":"gqa:12916481","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:17867588","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:0617273","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:00407249","generation":{"text":"pink","eos":true,"new_tokens":2}}
+{"id":"gqa:10225977","generation":{"text":"A man in a white shirt and black shorts jumping in the","eos":false,"new_tokens":12}}
+{"id":"gqa:04174293","generation":{"text":"Robot","eos":true,"new_tokens":2}}
+{"id":"gqa:01179480","generation":{"text":"tabby","eos":true,"new_tokens":3}}
+{"id":"gqa:091043758","generation":{"text":"outdoors","eos":true,"new_tokens":3}}
+{"id":"gqa:05899801","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:1079908","generation":{"text":"Tuxedo","eos":true,"new_tokens":4}}
+{"id":"gqa:131047920","generation":{"text":"Oven","eos":true,"new_tokens":3}}
+{"id":"gqa:13324829","generation":{"text":"Blue","eos":true,"new_tokens":2}}
+{"id":"gqa:133077","generation":{"text":"A spoon","eos":true,"new_tokens":3}}
+{"id":"gqa:05145844","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:04822691","generation":{"text":"Short","eos":true,"new_tokens":2}}
+{"id":"gqa:16171449","generation":{"text":"The man","eos":true,"new_tokens":3}}
+{"id":"gqa:09567495","generation":{"text":"dog","eos":true,"new_tokens":2}}
+{"id":"gqa:0820230","generation":{"text":"elephant","eos":true,"new_tokens":4}}
+{"id":"gqa:03186743","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:0139895","generation":{"text":"taxi","eos":true,"new_tokens":3}}
+{"id":"gqa:08842908","generation":{"text":"Shape","eos":true,"new_tokens":2}}
+{"id":"gqa:19949242","generation":{"text":"brokoli","eos":true,"new_tokens":4}}
+{"id":"gqa:0331951","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:17897751","generation":{"text":"Keyboard","eos":true,"new_tokens":2}}
+{"id":"gqa:11862368","generation":{"text":"Fruit juice","eos":true,"new_tokens":4}}
+{"id":"gqa:07515219","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:06588168","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:14682020","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:16995720","generation":{"text":"Dark blue","eos":true,"new_tokens":3}}
+{"id":"gqa:051061443","generation":{"text":"Brown","eos":true,"new_tokens":2}}
+{"id":"gqa:19501809","generation":{"text":"Black","eos":true,"new_tokens":2}}
+{"id":"gqa:19115635","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:0263134","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:03986778","generation":{"text":"Speed limit sign","eos":true,"new_tokens":4}}
+{"id":"gqa:0856982","generation":{"text":"A man","eos":true,"new_tokens":3}}
+{"id":"gqa:16269666","generation":{"text":"cat","eos":true,"new_tokens":2}}
+{"id":"gqa:11852193","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:01979347","generation":{"text":"Picture frame","eos":true,"new_tokens":3}}
+{"id":"gqa:12721332","generation":{"text":"cat","eos":true,"new_tokens":2}}
+{"id":"gqa:14550391","generation":{"text":"Bicycles","eos":true,"new_tokens":4}}
+{"id":"gqa:11749851","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:01892637","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:051062954","generation":{"text":"Right","eos":true,"new_tokens":2}}
+{"id":"gqa:15508073","generation":{"text":"sweater","eos":true,"new_tokens":4}}
+{"id":"gqa:09410681","generation":{"text":"People","eos":true,"new_tokens":2}}
+{"id":"gqa:17736414","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:07564587","generation":{"text":"red pepper","eos":true,"new_tokens":3}}
+{"id":"gqa:12785050","generation":{"text":"cattle","eos":true,"new_tokens":3}}
+{"id":"gqa:1847754","generation":{"text":"T-shirt","eos":true,"new_tokens":3}}
+{"id":"gqa:07241754","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:015050","generation":{"text":"Bed","eos":true,"new_tokens":2}}
+{"id":"gqa:07184489","generation":{"text":"Plate","eos":true,"new_tokens":3}}
+{"id":"gqa:02156317","generation":{"text":"A street sign with a stop sign and a car in the","eos":false,"new_tokens":12}}
+{"id":"gqa:13195190","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:13466893","generation":{"text":"red","eos":true,"new_tokens":2}}
+{"id":"gqa:15193438","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:11415857","generation":{"text":"Top","eos":true,"new_tokens":2}}
+{"id":"gqa:17790953","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:02845329","generation":{"text":"Black","eos":true,"new_tokens":2}}
+{"id":"gqa:15521828","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:14717026","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:13171451","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:14494851","generation":{"text":"Boy","eos":true,"new_tokens":2}}
+{"id":"gqa:19396685","generation":{"text":"television","eos":true,"new_tokens":4}}
+{"id":"gqa:151050094","generation":{"text":"Basket","eos":true,"new_tokens":2}}
+{"id":"gqa:01737852","generation":{"text":"dog","eos":true,"new_tokens":2}}
+{"id":"gqa:13469894","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:15940484","generation":{"text":"Black dogs","eos":true,"new_tokens":3}}
+{"id":"gqa:03713701","generation":{"text":"Red and white","eos":true,"new_tokens":4}}
+{"id":"gqa:10611082","generation":{"text":"bottom","eos":true,"new_tokens":2}}
+{"id":"gqa:08163594","generation":{"text":"Someone in the back row","eos":true,"new_tokens":6}}
+{"id":"gqa:181040668","generation":{"text":"Right","eos":true,"new_tokens":2}}
+{"id":"gqa:05712588","generation":{"text":"on the street","eos":true,"new_tokens":4}}
+{"id":"gqa:19772832","generation":{"text":"A man","eos":true,"new_tokens":3}}
+{"id":"gqa:04122281","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:01476419","generation":{"text":"Wire","eos":true,"new_tokens":2}}
+{"id":"gqa:04610713","generation":{"text":"Right","eos":true,"new_tokens":2}}
+{"id":"gqa:19635785","generation":{"text":"Couch","eos":true,"new_tokens":3}}
+{"id":"gqa:11800751","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:04119717","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:03676937","generation":{"text":"Black","eos":true,"new_tokens":2}}
+{"id":"gqa:13339512","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:17745636","generation":{"text":"A woman","eos":true,"new_tokens":3}}
+{"id":"gqa:06589022","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:05459260","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:0688934","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:07301810","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:17888648","generation":{"text":"brokoli","eos":true,"new_tokens":4}}
+{"id":"gqa:11546633","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:10919450","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:00424389","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:05865353","generation":{"text":"Countertop","eos":true,"new_tokens":3}}
+{"id":"gqa:01354280","generation":{"text":"Blue","eos":true,"new_tokens":2}}
+{"id":"gqa:08134825","generation":{"text":"Microwave oven","eos":true,"new_tokens":4}}
+{"id":"gqa:09464358","generation":{"text":"Black","eos":true,"new_tokens":2}}
+{"id":"gqa:15854501","generation":{"text":"smartphone","eos":true,"new_tokens":3}}
+{"id":"gqa:14165882","generation":{"text":"Smartphone","eos":true,"new_tokens":3}}
+{"id":"gqa:10980789","generation":{"text":"Zebra","eos":true,"new_tokens":4}}
+{"id":"gqa:06418346","generation":{"text":"Computer","eos":true,"new_tokens":2}}
+{"id":"gqa:10326376","generation":{"text":"red","eos":true,"new_tokens":2}}
+{"id":"gqa:12204175","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:02554905","generation":{"text":"Table","eos":true,"new_tokens":2}}
+{"id":"gqa:15700408","generation":{"text":"Red","eos":true,"new_tokens":2}}
+{"id":"gqa:1864244","generation":{"text":"bottom","eos":true,"new_tokens":2}}
+{"id":"gqa:15975190","generation":{"text":"Remote control","eos":true,"new_tokens":3}}
+{"id":"gqa:03104627","generation":{"text":"Indoor","eos":true,"new_tokens":3}}
+{"id":"gqa:11985814","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:0435209","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:13124659","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:07696626","generation":{"text":"yes","eos":true,"new_tokens":2}}
+{"id":"gqa:0837279","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:05304580","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:121049438","generation":{"text":"yellow","eos":true,"new_tokens":2}}
+{"id":"gqa:02118834","generation":{"text":"bottom","eos":true,"new_tokens":2}}
+{"id":"gqa:15810566","generation":{"text":"truck","eos":true,"new_tokens":3}}
+{"id":"gqa:0625006","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:0912221","generation":{"text":"bus","eos":true,"new_tokens":2}}
+{"id":"gqa:06459366","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:13421366","generation":{"text":"TV","eos":true,"new_tokens":2}}
+{"id":"gqa:1118700","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:05515937","generation":{"text":"Bald eagle","eos":true,"new_tokens":4}}
+{"id":"gqa:04157956","generation":{"text":"Laptop","eos":true,"new_tokens":3}}
+{"id":"gqa:101004501","generation":{"text":"green","eos":true,"new_tokens":2}}
+{"id":"gqa:00204232","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:19313583","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:17939311","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:13298965","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:19180327","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:15471781","generation":{"text":"A batter","eos":true,"new_tokens":3}}
+{"id":"gqa:19562451","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:06385569","generation":{"text":"Paper","eos":true,"new_tokens":2}}
+{"id":"gqa:14682076","generation":{"text":"Stone","eos":true,"new_tokens":2}}
+{"id":"gqa:19831270","generation":{"text":"White and black uniform","eos":true,"new_tokens":5}}
+{"id":"gqa:02245917","generation":{"text":"Top","eos":true,"new_tokens":2}}
+{"id":"gqa:17573694","generation":{"text":"Dalgalı","eos":true,"new_tokens":4}}
+{"id":"gqa:18368271","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:19192055","generation":{"text":"bottom","eos":true,"new_tokens":2}}
+{"id":"gqa:14424126","generation":{"text":"elephant","eos":true,"new_tokens":4}}
+{"id":"gqa:02791842","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:06840214","generation":{"text":"bottom","eos":true,"new_tokens":2}}
+{"id":"gqa:14503112","generation":{"text":"Small","eos":true,"new_tokens":2}}
+{"id":"gqa:02207909","generation":{"text":"car","eos":true,"new_tokens":2}}
+{"id":"gqa:10775909","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:151034980","generation":{"text":"White","eos":true,"new_tokens":2}}
+{"id":"gqa:17898193","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:00248236","generation":{"text":"Table","eos":true,"new_tokens":2}}
+{"id":"gqa:01354192","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:14913160","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:19262678","generation":{"text":"Bears","eos":true,"new_tokens":3}}
+{"id":"gqa:09469636","generation":{"text":"Computer","eos":true,"new_tokens":2}}
+{"id":"gqa:0130632","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:04938717","generation":{"text":"A person in a black jacket and blue shorts is skateboarding","eos":false,"new_tokens":12}}
+{"id":"gqa:10108454","generation":{"text":"Green coat","eos":true,"new_tokens":3}}
+{"id":"gqa:08495189","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:00352736","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:18554985","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:09430044","generation":{"text":"A clock","eos":true,"new_tokens":3}}
+{"id":"gqa:18719689","generation":{"text":"Umbrella","eos":true,"new_tokens":3}}
+{"id":"gqa:07337531","generation":{"text":"White","eos":true,"new_tokens":2}}
+{"id":"gqa:16578784","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:16282195","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:00132518","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:121042651","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:16801726","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:15777191","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:06943250","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:00747847","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:01847982","generation":{"text":"zebra","eos":true,"new_tokens":3}}
+{"id":"gqa:08577185","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:1044416","generation":{"text":"A woman playing a violin","eos":true,"new_tokens":6}}
+{"id":"gqa:01889053","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:04822967","generation":{"text":"keyboard","eos":true,"new_tokens":3}}
+{"id":"gqa:10933245","generation":{"text":"Large","eos":true,"new_tokens":2}}
+{"id":"gqa:08417974","generation":{"text":"Oven","eos":true,"new_tokens":3}}
+{"id":"gqa:09241566","generation":{"text":"Beige","eos":true,"new_tokens":3}}
+{"id":"gqa:05843558","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:07395612","generation":{"text":"polar bear","eos":true,"new_tokens":3}}
+{"id":"gqa:17929748","generation":{"text":"Pantolon","eos":true,"new_tokens":4}}
+{"id":"gqa:07317256","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:07680023","generation":{"text":"Sandviç","eos":true,"new_tokens":3}}
+{"id":"gqa:10763997","generation":{"text":"Top","eos":true,"new_tokens":2}}
+{"id":"gqa:00293636","generation":{"text":"Laptop","eos":true,"new_tokens":3}}
+{"id":"gqa:06262510","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:131026982","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:08536115","generation":{"text":"Cigarettes","eos":true,"new_tokens":4}}
+{"id":"gqa:00453039","generation":{"text":"yes","eos":true,"new_tokens":2}}
+{"id":"gqa:1960587","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:02631673","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:14465521","generation":{"text":"The man in the black shirt","eos":true,"new_tokens":7}}
+{"id":"gqa:14303429","generation":{"text":"Metal","eos":true,"new_tokens":2}}
+{"id":"gqa:15650918","generation":{"text":"Text","eos":true,"new_tokens":2}}
+{"id":"gqa:13273549","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:01601414","generation":{"text":"rectangular","eos":true,"new_tokens":3}}
+{"id":"gqa:19606966","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:12824080","generation":{"text":"The man","eos":true,"new_tokens":3}}
+{"id":"gqa:13554194","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:02914745","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:19805735","generation":{"text":"bottom","eos":true,"new_tokens":2}}
+{"id":"gqa:0283373","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:0527738","generation":{"text":"A blue and white cow","eos":true,"new_tokens":6}}
+{"id":"gqa:14563776","generation":{"text":"blue","eos":true,"new_tokens":2}}
+{"id":"gqa:01375120","generation":{"text":"Blue scarves","eos":true,"new_tokens":4}}
+{"id":"gqa:11318050","generation":{"text":"A baseball uniform","eos":true,"new_tokens":4}}
+{"id":"gqa:06134756","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:1727413","generation":{"text":"The man","eos":true,"new_tokens":3}}
+{"id":"gqa:13273521","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:07925466","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:16116551","generation":{"text":"Cumberland Nehri","eos":true,"new_tokens":4}}
+{"id":"gqa:00974541","generation":{"text":"Station","eos":true,"new_tokens":2}}
+{"id":"gqa:10550908","generation":{"text":"Walking","eos":true,"new_tokens":2}}
+{"id":"gqa:18619139","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:04198133","generation":{"text":"Tie and suit","eos":true,"new_tokens":5}}
+{"id":"gqa:04491658","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:03252182","generation":{"text":"Ripley","eos":true,"new_tokens":4}}
+{"id":"gqa:15726930","generation":{"text":"chair","eos":true,"new_tokens":2}}
+{"id":"gqa:05111239","generation":{"text":"The man in the picture","eos":true,"new_tokens":6}}
+{"id":"gqa:13843159","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:0459189","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:16308336","generation":{"text":"A man on a skateboard","eos":true,"new_tokens":7}}
+{"id":"gqa:10644356","generation":{"text":"Cushion","eos":true,"new_tokens":4}}
+{"id":"gqa:10274487","generation":{"text":"Batter and catcher","eos":true,"new_tokens":5}}
+{"id":"gqa:10303724","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:06818178","generation":{"text":"Black and white basketball jersey","eos":true,"new_tokens":6}}
+{"id":"gqa:12784458","generation":{"text":"Banyo","eos":true,"new_tokens":3}}
+{"id":"gqa:00503977","generation":{"text":"Dark clothing","eos":true,"new_tokens":3}}
+{"id":"gqa:05891651","generation":{"text":"yes","eos":true,"new_tokens":2}}
+{"id":"gqa:06699055","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:11290284","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:19901968","generation":{"text":"Salata","eos":true,"new_tokens":3}}
+{"id":"gqa:051064941","generation":{"text":"A man in a helmet and a woman in a helmet","eos":true,"new_tokens":12}}
+{"id":"gqa:06328802","generation":{"text":"bear","eos":true,"new_tokens":2}}
+{"id":"gqa:03616457","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:03658194","generation":{"text":"broccoli","eos":true,"new_tokens":3}}
+{"id":"gqa:14618520","generation":{"text":"no","eos":true,"new_tokens":2}}
+{"id":"gqa:13555503","generation":{"text":"ball","eos":true,"new_tokens":2}}
+{"id":"gqa:01445596","generation":{"text":"Right","eos":true,"new_tokens":2}}
+{"id":"gqa:16416031","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:18963541","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:151054884","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:17647453","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:00364621","generation":{"text":"Dunkin' Donuts","eos":true,"new_tokens":6}}
+{"id":"gqa:09249700","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:14445842","generation":{"text":"A vase with flowers","eos":true,"new_tokens":5}}
+{"id":"gqa:17284998","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:04834468","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:16259110","generation":{"text":"giraffe","eos":true,"new_tokens":3}}
+{"id":"gqa:08481451","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:14360327","generation":{"text":"chair","eos":true,"new_tokens":2}}
+{"id":"gqa:09729091","generation":{"text":"Red food coloring","eos":true,"new_tokens":4}}
+{"id":"gqa:08549020","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:01478160","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:00747886","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:07548075","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:02228023","generation":{"text":"Bed","eos":true,"new_tokens":2}}
+{"id":"gqa:05768172","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:101002399","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:12380218","generation":{"text":"Disposable roll","eos":true,"new_tokens":4}}
+{"id":"gqa:16145268","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:01859527","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:05656460","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:04224772","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:12404391","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:00996635","generation":{"text":"Black shirt","eos":true,"new_tokens":3}}
+{"id":"gqa:094001","generation":{"text":"kamyon","eos":true,"new_tokens":3}}
+{"id":"gqa:061570","generation":{"text":"Zoo","eos":true,"new_tokens":3}}
+{"id":"gqa:091017094","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:01877999","generation":{"text":"Huge","eos":true,"new_tokens":3}}
+{"id":"gqa:13265887","generation":{"text":"Hawaii","eos":true,"new_tokens":3}}
+{"id":"gqa:06600185","generation":{"text":"Right","eos":true,"new_tokens":2}}
+{"id":"gqa:06930189","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:19908628","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:07600709","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:00484593","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:01297268","generation":{"text":"Brokoli","eos":true,"new_tokens":4}}
+{"id":"gqa:13110426","generation":{"text":"dog","eos":true,"new_tokens":2}}
+{"id":"gqa:17834523","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:18300418","generation":{"text":"Microwave oven","eos":true,"new_tokens":4}}
+{"id":"gqa:02539444","generation":{"text":"Blue jacket and black pants","eos":true,"new_tokens":6}}
+{"id":"gqa:08255647","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:141013270","generation":{"text":"A bench","eos":true,"new_tokens":3}}
+{"id":"gqa:13278202","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:17206317","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:0111171","generation":{"text":"On the table","eos":true,"new_tokens":4}}
+{"id":"gqa:02884429","generation":{"text":"Metal","eos":true,"new_tokens":2}}
+{"id":"gqa:00945883","generation":{"text":"chair","eos":true,"new_tokens":2}}
+{"id":"gqa:02314988","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:06139943","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:11169750","generation":{"text":"Small","eos":true,"new_tokens":2}}
+{"id":"gqa:06587242","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:1181049","generation":{"text":"Colored","eos":true,"new_tokens":3}}
+{"id":"gqa:18885749","generation":{"text":"apple","eos":true,"new_tokens":2}}
+{"id":"gqa:0354476","generation":{"text":"On the ground","eos":true,"new_tokens":4}}
+{"id":"gqa:02876527","generation":{"text":"fences","eos":true,"new_tokens":3}}
+{"id":"gqa:031015712","generation":{"text":"A woman","eos":true,"new_tokens":3}}
+{"id":"gqa:05443935","generation":{"text":"Desktop","eos":true,"new_tokens":2}}
+{"id":"gqa:06418303","generation":{"text":"televizyon","eos":true,"new_tokens":4}}
+{"id":"gqa:1369833","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:10734973","generation":{"text":"Red","eos":true,"new_tokens":2}}
+{"id":"gqa:19861403","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:12295427","generation":{"text":"Truck","eos":true,"new_tokens":3}}
+{"id":"gqa:0857160","generation":{"text":"Skateboarder","eos":true,"new_tokens":5}}
+{"id":"gqa:18906713","generation":{"text":"People at the train station","eos":true,"new_tokens":6}}
+{"id":"gqa:13278300","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:0376516","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:0647638","generation":{"text":"Red","eos":true,"new_tokens":2}}
+{"id":"gqa:12456475","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:17897769","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:139124","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:01165310","generation":{"text":"living room","eos":true,"new_tokens":3}}
+{"id":"gqa:1542384","generation":{"text":"Man in a suit","eos":true,"new_tokens":5}}
+{"id":"gqa:03719411","generation":{"text":"A coat","eos":true,"new_tokens":3}}
+{"id":"gqa:15138772","generation":{"text":"mirror","eos":true,"new_tokens":2}}
+{"id":"gqa:11207519","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:03623366","generation":{"text":"Sitting on the bench","eos":true,"new_tokens":6}}
+{"id":"gqa:07886690","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:12880993","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:11354613","generation":{"text":"truck","eos":true,"new_tokens":3}}
+{"id":"gqa:06215927","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:11606488","generation":{"text":"Larger","eos":true,"new_tokens":3}}
+{"id":"gqa:03825590","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:187894","generation":{"text":"Blossoms","eos":true,"new_tokens":4}}
+{"id":"gqa:18655496","generation":{"text":"cat","eos":true,"new_tokens":2}}
+{"id":"gqa:0735215","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:05476683","generation":{"text":"Right","eos":true,"new_tokens":2}}
+{"id":"gqa:18471291","generation":{"text":"Book","eos":true,"new_tokens":2}}
+{"id":"gqa:071035244","generation":{"text":"cat","eos":true,"new_tokens":2}}
+{"id":"gqa:04777414","generation":{"text":"blue","eos":true,"new_tokens":2}}
+{"id":"gqa:07883722","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:101024425","generation":{"text":"Salata","eos":true,"new_tokens":3}}
+{"id":"gqa:061022670","generation":{"text":"Brown","eos":true,"new_tokens":2}}
+{"id":"gqa:13345897","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:111053919","generation":{"text":"brown","eos":true,"new_tokens":2}}
+{"id":"gqa:00171629","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:00415120","generation":{"text":"White","eos":true,"new_tokens":2}}
+{"id":"gqa:10432938","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:03919353","generation":{"text":"top","eos":true,"new_tokens":2}}
+{"id":"gqa:01375291","generation":{"text":"Batter","eos":true,"new_tokens":3}}
+{"id":"gqa:09564196","generation":{"text":"White","eos":true,"new_tokens":2}}
+{"id":"gqa:09686784","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:11846070","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:18546578","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:11351570","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:07831564","generation":{"text":"Right","eos":true,"new_tokens":2}}
+{"id":"gqa:11318607","generation":{"text":"2 months","eos":true,"new_tokens":3}}
+{"id":"gqa:01179125","generation":{"text":"Black headphones","eos":true,"new_tokens":3}}
+{"id":"gqa:04920849","generation":{"text":"Brown bread","eos":true,"new_tokens":3}}
+{"id":"gqa:03196319","generation":{"text":"Baseball player","eos":true,"new_tokens":4}}
+{"id":"gqa:02269227","generation":{"text":"Tablet","eos":true,"new_tokens":2}}
+{"id":"gqa:1930622","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:04863800","generation":{"text":"broccoli","eos":true,"new_tokens":3}}
+{"id":"gqa:09889117","generation":{"text":"Yellow","eos":true,"new_tokens":2}}
+{"id":"gqa:191039136","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:04197677","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:05325787","generation":{"text":"zürafa","eos":true,"new_tokens":4}}
+{"id":"gqa:10243612","generation":{"text":"Zoo","eos":true,"new_tokens":3}}
+{"id":"gqa:00684257","generation":{"text":"Microwave","eos":true,"new_tokens":3}}
+{"id":"gqa:10366295","generation":{"text":"Smartphone","eos":true,"new_tokens":3}}
+{"id":"gqa:17866764","generation":{"text":"Books","eos":true,"new_tokens":2}}
+{"id":"gqa:06406457","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:11774214","generation":{"text":"Maybe wet","eos":true,"new_tokens":3}}
+{"id":"gqa:06454985","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:03288245","generation":{"text":"laptop","eos":true,"new_tokens":3}}
+{"id":"gqa:19985390","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:19397821","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:10768663","generation":{"text":"white","eos":true,"new_tokens":2}}
+{"id":"gqa:02925498","generation":{"text":"Behind","eos":true,"new_tokens":2}}
+{"id":"gqa:13362362","generation":{"text":"Closet organizer","eos":true,"new_tokens":4}}
+{"id":"gqa:19273427","generation":{"text":"no","eos":true,"new_tokens":2}}
+{"id":"gqa:08594579","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:15394073","generation":{"text":"Furniture","eos":true,"new_tokens":4}}
+{"id":"gqa:13979770","generation":{"text":"On his back","eos":true,"new_tokens":4}}
+{"id":"gqa:18834973","generation":{"text":"Motorcycle","eos":true,"new_tokens":3}}
+{"id":"gqa:12164552","generation":{"text":"A woman","eos":true,"new_tokens":3}}
+{"id":"gqa:19222062","generation":{"text":"Toilet","eos":true,"new_tokens":3}}
+{"id":"gqa:191005574","generation":{"text":"Right","eos":true,"new_tokens":2}}
+{"id":"gqa:03869811","generation":{"text":"laptop","eos":true,"new_tokens":3}}
+{"id":"gqa:09128538","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:10884117","generation":{"text":"Surfing","eos":true,"new_tokens":3}}
+{"id":"gqa:07726143","generation":{"text":"Black","eos":true,"new_tokens":2}}
+{"id":"gqa:12435185","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:17504982","generation":{"text":"Two men","eos":true,"new_tokens":3}}
+{"id":"gqa:03308155","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:19555949","generation":{"text":"Couch and coffee table","eos":true,"new_tokens":6}}
+{"id":"gqa:14823243","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:01350585","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:04583755","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:19776066","generation":{"text":"brown","eos":true,"new_tokens":2}}
+{"id":"gqa:00355959","generation":{"text":"White","eos":true,"new_tokens":2}}
+{"id":"gqa:12536805","generation":{"text":"Elephants","eos":true,"new_tokens":4}}
+{"id":"gqa:19325801","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:11119239","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:07111725","generation":{"text":"A sweater","eos":true,"new_tokens":3}}
+{"id":"gqa:19922457","generation":{"text":"Bowl","eos":true,"new_tokens":3}}
+{"id":"gqa:08892004","generation":{"text":"Red metal","eos":true,"new_tokens":3}}
+{"id":"gqa:01174058","generation":{"text":"Blond","eos":true,"new_tokens":3}}
+{"id":"gqa:00804800","generation":{"text":"White","eos":true,"new_tokens":2}}
+{"id":"gqa:11867546","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:07513109","generation":{"text":"Sunny","eos":true,"new_tokens":3}}
+{"id":"gqa:01343815","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:0978999","generation":{"text":"Dog","eos":true,"new_tokens":2}}
+{"id":"gqa:04431917","generation":{"text":"Green","eos":true,"new_tokens":2}}
+{"id":"gqa:10541743","generation":{"text":"baseball balls","eos":true,"new_tokens":4}}
+{"id":"gqa:13831565","generation":{"text":"blue","eos":true,"new_tokens":2}}
+{"id":"gqa:08764116","generation":{"text":"snowboarder","eos":true,"new_tokens":5}}
+{"id":"gqa:07753656","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:05281134","generation":{"text":"Shopping mall","eos":true,"new_tokens":4}}
+{"id":"gqa:03829737","generation":{"text":"Greeting cards","eos":true,"new_tokens":5}}
+{"id":"gqa:18590944","generation":{"text":"Garaj","eos":true,"new_tokens":3}}
+{"id":"gqa:15597350","generation":{"text":"yellow","eos":true,"new_tokens":2}}
+{"id":"gqa:11125229","generation":{"text":"red","eos":true,"new_tokens":2}}
+{"id":"gqa:19191760","generation":{"text":"Laptop","eos":true,"new_tokens":3}}
+{"id":"gqa:00232852","generation":{"text":"An advert","eos":true,"new_tokens":3}}
+{"id":"gqa:11498990","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:18264958","generation":{"text":"Blue","eos":true,"new_tokens":2}}
+{"id":"gqa:13947106","generation":{"text":"White","eos":true,"new_tokens":2}}
+{"id":"gqa:09686866","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:1527685","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:01456896","generation":{"text":"Spectators","eos":true,"new_tokens":3}}
+{"id":"gqa:19396754","generation":{"text":"DVD player","eos":true,"new_tokens":3}}
+{"id":"gqa:18573110","generation":{"text":"Berries","eos":true,"new_tokens":3}}
+{"id":"gqa:12325169","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:10303742","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:16753817","generation":{"text":"Cats","eos":true,"new_tokens":3}}
+{"id":"gqa:17453194","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:12751962","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:14192682","generation":{"text":"A player","eos":true,"new_tokens":3}}
+{"id":"gqa:17985935","generation":{"text":"left","eos":true,"new_tokens":2}}
+{"id":"gqa:18531597","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:11576990","generation":{"text":"Woman","eos":true,"new_tokens":2}}
+{"id":"gqa:01557917","generation":{"text":"car","eos":true,"new_tokens":2}}
+{"id":"gqa:00760589","generation":{"text":"Blue","eos":true,"new_tokens":2}}
+{"id":"gqa:07197858","generation":{"text":"Hands-free device","eos":true,"new_tokens":5}}
+{"id":"gqa:14915316","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:0936008","generation":{"text":"Behind the person","eos":true,"new_tokens":4}}
+{"id":"gqa:13354925","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:12658678","generation":{"text":"At","eos":true,"new_tokens":2}}
+{"id":"gqa:10646869","generation":{"text":"Sandviç","eos":true,"new_tokens":3}}
+{"id":"gqa:13908070","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:19460694","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:06894984","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:131048044","generation":{"text":"Gas valve","eos":true,"new_tokens":3}}
+{"id":"gqa:05660642","generation":{"text":"Gifts","eos":true,"new_tokens":3}}
+{"id":"gqa:04168341","generation":{"text":"Island","eos":true,"new_tokens":3}}
+{"id":"gqa:11577042","generation":{"text":"Laptop","eos":true,"new_tokens":3}}
+{"id":"gqa:1942672","generation":{"text":"The man","eos":true,"new_tokens":3}}
+{"id":"gqa:051029220","generation":{"text":"A child","eos":true,"new_tokens":3}}
+{"id":"gqa:1399447","generation":{"text":"Wooden cabinet","eos":true,"new_tokens":4}}
+{"id":"gqa:08784757","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:11293443","generation":{"text":"horse","eos":true,"new_tokens":2}}
+{"id":"gqa:07237783","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:09937772","generation":{"text":"Laptop power cable","eos":true,"new_tokens":5}}
+{"id":"gqa:06114064","generation":{"text":"Thick leather","eos":true,"new_tokens":4}}
+{"id":"gqa:09658446","generation":{"text":"Blue","eos":true,"new_tokens":2}}
+{"id":"gqa:171008420","generation":{"text":"Blue apron","eos":true,"new_tokens":3}}
+{"id":"gqa:19322057","generation":{"text":"Behind","eos":true,"new_tokens":2}}
+{"id":"gqa:02155688","generation":{"text":"A black bird","eos":true,"new_tokens":4}}
+{"id":"gqa:06636087","generation":{"text":"A wedding dress","eos":true,"new_tokens":4}}
+{"id":"gqa:03101531","generation":{"text":"vanity","eos":true,"new_tokens":3}}
+{"id":"gqa:02805159","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:19737193","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:05609323","generation":{"text":"Blue","eos":true,"new_tokens":2}}
+{"id":"gqa:19630299","generation":{"text":"Right","eos":true,"new_tokens":2}}
+{"id":"gqa:11649314","generation":{"text":"Green","eos":true,"new_tokens":2}}
+{"id":"gqa:17790053","generation":{"text":"white","eos":true,"new_tokens":2}}
+{"id":"gqa:14600125","generation":{"text":"Brokoli and carrots","eos":true,"new_tokens":6}}
+{"id":"gqa:01892819","generation":{"text":"Rice dish","eos":true,"new_tokens":3}}
+{"id":"gqa:08149398","generation":{"text":"couch","eos":true,"new_tokens":3}}
+{"id":"gqa:19388648","generation":{"text":"White sauce and scallions","eos":true,"new_tokens":6}}
+{"id":"gqa:0744844","generation":{"text":"Keyboard","eos":true,"new_tokens":2}}
+{"id":"gqa:15973489","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:10542976","generation":{"text":"bottom","eos":true,"new_tokens":2}}
+{"id":"gqa:02653772","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:08100404","generation":{"text":"Right","eos":true,"new_tokens":2}}
+{"id":"gqa:05687548","generation":{"text":"Right","eos":true,"new_tokens":2}}
+{"id":"gqa:10434881","generation":{"text":"sandalye","eos":true,"new_tokens":4}}
+{"id":"gqa:01253013","generation":{"text":"mats","eos":true,"new_tokens":3}}
+{"id":"gqa:18543970","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:16644216","generation":{"text":"elephant","eos":true,"new_tokens":4}}
+{"id":"gqa:16579009","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:15146954","generation":{"text":"apple","eos":true,"new_tokens":2}}
+{"id":"gqa:0647562","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:13487515","generation":{"text":"Metal","eos":true,"new_tokens":2}}
+{"id":"gqa:02171812","generation":{"text":"train station","eos":true,"new_tokens":3}}
+{"id":"gqa:02889096","generation":{"text":"A game","eos":true,"new_tokens":3}}
+{"id":"gqa:11332473","generation":{"text":"Concrete","eos":true,"new_tokens":3}}
+{"id":"gqa:16348534","generation":{"text":"banana","eos":true,"new_tokens":3}}
+{"id":"gqa:00947223","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:02625633","generation":{"text":"Microwave dinner","eos":true,"new_tokens":4}}
+{"id":"gqa:17700328","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:0231455","generation":{"text":"Right behind the baby cows","eos":true,"new_tokens":6}}
+{"id":"gqa:00883094","generation":{"text":"Left","eos":true,"new_tokens":2}}
+{"id":"gqa:141041773","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:19637932","generation":{"text":"right","eos":true,"new_tokens":2}}
+{"id":"gqa:08286","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:09543918","generation":{"text":"Laptop","eos":true,"new_tokens":3}}
+{"id":"gqa:00947206","generation":{"text":"frisbee","eos":true,"new_tokens":4}}
+{"id":"gqa:19307387","generation":{"text":"A woman","eos":true,"new_tokens":3}}
+{"id":"gqa:09692812","generation":{"text":"Oranges","eos":true,"new_tokens":3}}
+{"id":"gqa:15101300","generation":{"text":"Ceket","eos":true,"new_tokens":3}}
+{"id":"gqa:00760760","generation":{"text":"Yes","eos":true,"new_tokens":2}}
+{"id":"gqa:13741124","generation":{"text":"cat","eos":true,"new_tokens":2}}
+{"id":"gqa:02247","generation":{"text":"Projector","eos":true,"new_tokens":3}}
+{"id":"gqa:0617082","generation":{"text":"Black jacket and jeans","eos":true,"new_tokens":5}}
+{"id":"gqa:02752422","generation":{"text":"No","eos":true,"new_tokens":2}}
+{"id":"gqa:07928233","generation":{"text":"Laptop","eos":true,"new_tokens":3}}
+{"id":"gqa:02598562","generation":{"text":"right","eos":true,"new_tokens":2}}
