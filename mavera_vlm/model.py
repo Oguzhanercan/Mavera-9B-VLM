@@ -1,4 +1,4 @@
-"""Prompt assembly, backbone loading, vision encoding and greedy generation for Mavera 9B VLM."""
+"""Prompt assembly, backbone loading, vision encoding and greedy generation for Mavera-9B-VLM."""
 from collections import namedtuple
 from hashlib import sha256
 from pathlib import Path

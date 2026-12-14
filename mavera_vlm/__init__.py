@@ -1,4 +1,4 @@
-"""Mavera 9B VLM research preview. Built with Bilge — https://bilge.gov.tr/license"""
+"""Mavera-9B-VLM research preview. Built with Bilge — https://bilge.gov.tr/license"""
 
 __version__ = "0.1.0"
 

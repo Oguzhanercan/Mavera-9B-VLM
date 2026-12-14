@@ -1,6 +1,6 @@
 # Limitations
 
-Mavera 9B VLM is a research preview. Do not use it where accurate visual descriptions matter.
+Mavera-9B-VLM is a research preview. Do not use it where accurate visual descriptions matter.
 
 - **Unreliable open-ended descriptions.** In the sealed 40-image audit, 25 captions contained a material error
   (invented objects, wrong vehicle or animal type, unsupported locations or named places) and only 10 were judged

@@ -2,7 +2,7 @@
   <img src="assets/mavera-banner.png" alt="Mavera" width="720">
 </p>
 
-<h1 align="center">Mavera 9B VLM</h1>
+<h1 align="center">Mavera-9B-VLM</h1>
 
 <p align="center">
   Open-weight Turkish-first vision-language research preview built on Bilge-9B-base and SigLIP 2
@@ -20,10 +20,10 @@
   derived from <a href="https://huggingface.co/BILGEM-AI/Bilge-9B-base">Bilge-9B-base</a> by TÜBİTAK BİLGEM
 </p>
 
-Mavera 9B VLM is an independent project. It is not an official Bilge release and is not endorsed by TÜBİTAK or
+Mavera-9B-VLM is an independent project. It is not an official Bilge release and is not endorsed by TÜBİTAK or
 TÜBİTAK BİLGEM.
 
-Mavera 9B VLM is a **research preview** of a Turkish-first vision-language model. It adds a visual interface to
+Mavera-9B-VLM is a **research preview** of a Turkish-first vision-language model. It adds a visual interface to
 Bilge-9B-base with a frozen [SigLIP 2](https://arxiv.org/abs/2502.14786) Base encoder, a learned projector and a
 QLoRA adapter. It answers short visual questions and produces Turkish image descriptions, but its open-ended
 descriptions are often unreliable. It is not a production-ready general-purpose VLM.
@@ -94,7 +94,7 @@ with `python -m benchmarks.score`. Baseline: Qwen3.5-9B with matched 256×256 in
 12 new tokens. See [EVALUATION.md](EVALUATION.md) for scopes and protocol and
 [`benchmarks/results/ledger.json`](benchmarks/results/ledger.json) for the machine-readable ledger.
 
-| Evaluation | Scope | Mavera 9B VLM | Qwen3.5-9B |
+| Evaluation | Scope | Mavera-9B-VLM | Qwen3.5-9B |
 | --- | ---: | ---: | ---: |
 | CV-Bench, official source-weighted accuracy | 2,638 (full) | 48.86 | 78.67† |
 | POPE accuracy, exposure-screened | 8,388 of 9,000 | 79.26 | 86.50 |
@@ -122,10 +122,10 @@ or custom, and the model inherits the limitations of Bilge-9B-base and SigLIP 2.
 
 | Model | Role |
 | --- | --- |
-| Mavera 9B VLM (this repository) | multimodal research preview: image and text input, text output |
+| Mavera-9B-VLM (this repository) | multimodal research preview: image and text input, text output |
 | [Mavera-FLASH-9B](https://github.com/Oguzhanercan/Mavera-FLASH-9B) | EAGLE-3-style speculative-decoding drafter that accelerates text generation of Bilge-9B-base |
 
-The two are separate research artifacts built on the same backbone. Mavera 9B VLM does not use the FLASH
+The two are separate research artifacts built on the same backbone. Mavera-9B-VLM does not use the FLASH
 drafter, and there is no combined accelerated multimodal model.
 
 ## References

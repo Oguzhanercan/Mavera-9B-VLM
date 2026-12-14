@@ -2,7 +2,7 @@
 
 ## Common protocol
 
-| Setting | Mavera 9B VLM | Qwen3.5-9B (matched) |
+| Setting | Mavera-9B-VLM | Qwen3.5-9B (matched) |
 | --- | --- | --- |
 | Weights | release projector `494b1d7c…`, adapter `a51a2d95…` | `Qwen/Qwen3.5-9B` @ `c202236235762e1c871ad0ccb60c8ee5ba337b9a` |
 | Precision | NF4 language model, bf16 SigLIP 2 | NF4 language model, bf16 vision tower and LM head |
@@ -78,7 +78,7 @@ reviewer inspecting the photograph, with a rubric for supported claims, salient 
 claims, fluency, material errors and overall usefulness. There was one reviewer per caption, no independent human
 verification and no agreement estimate; treat these counts as indicative.
 
-| Metric | Mavera 9B VLM | Qwen3.5-9B matched |
+| Metric | Mavera-9B-VLM | Qwen3.5-9B matched |
 | --- | ---: | ---: |
 | Useful and reliable | 10/40 | 31/40 |
 | Captions with material errors | 25/40 | 8/40 |

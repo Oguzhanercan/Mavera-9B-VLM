@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "mavera-vlm"
 version = "0.1.0"
-description = "Mavera 9B VLM: Turkish-first vision-language research preview. Built with Bilge."
+description = "Mavera-9B-VLM: Turkish-first vision-language research preview. Built with Bilge."
 requires-python = ">=3.10"
 readme = "README.md"
 license = {file = "LICENSE"}

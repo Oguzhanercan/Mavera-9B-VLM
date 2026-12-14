@@ -1,4 +1,4 @@
-"""Local Gradio demo for Mavera 9B VLM."""
+"""Local Gradio demo for Mavera-9B-VLM."""
 import argparse
 
 import gradio as gr
@@ -20,7 +20,7 @@ def create_demo(model):
         inputs=[gr.Image(type="pil", label="Image"), gr.Textbox(value=DEFAULT_QUESTION, label="Question"),
                 gr.Slider(1, 256, value=64, step=1, label="Max new tokens")],
         outputs=gr.Textbox(label="Answer"),
-        title="Mavera 9B VLM",
+        title="Mavera-9B-VLM",
         description=NOTICE,
         api_name="answer",
     ).queue(default_concurrency_limit=1)

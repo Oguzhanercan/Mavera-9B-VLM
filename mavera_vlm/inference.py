@@ -1,4 +1,4 @@
-"""Mavera 9B VLM inference API and command-line interface."""
+"""Mavera-9B-VLM inference API and command-line interface."""
 import argparse
 import json
 from pathlib import Path
